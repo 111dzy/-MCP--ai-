@@ -1,0 +1,1038 @@
+[
+ {
+  "targetNode": "Accent pillow",
+  "sourceGlb": "./refined/sofa_soft.glb",
+  "sourceNode": "Accent pillow",
+  "enabled": true,
+  "note": "A 沙发软包：超椭球鼓包+捏褶+滚边中缝 2026-12-06, 1792 verts"
+ },
+ {
+  "targetNode": "Accent pillow.001",
+  "sourceGlb": "./refined/sofa_soft.glb",
+  "sourceNode": "Accent pillow.001",
+  "enabled": true,
+  "note": "A 沙发软包：超椭球鼓包+捏褶+滚边中缝 2026-12-06, 1792 verts"
+ },
+ {
+  "targetNode": "Back cushion",
+  "sourceGlb": "./refined/sofa_soft.glb",
+  "sourceNode": "Back cushion",
+  "enabled": true,
+  "note": "A 沙发软包：超椭球鼓包+捏褶+滚边中缝 2026-12-06, 2592 verts"
+ },
+ {
+  "targetNode": "Back cushion.001",
+  "sourceGlb": "./refined/sofa_soft.glb",
+  "sourceNode": "Back cushion.001",
+  "enabled": true,
+  "note": "A 沙发软包：超椭球鼓包+捏褶+滚边中缝 2026-12-06, 2592 verts"
+ },
+ {
+  "targetNode": "Back cushion.002",
+  "sourceGlb": "./refined/sofa_soft.glb",
+  "sourceNode": "Back cushion.002",
+  "enabled": true,
+  "note": "A 沙发软包：超椭球鼓包+捏褶+滚边中缝 2026-12-06, 2592 verts"
+ },
+ {
+  "targetNode": "Individual seat cushion",
+  "sourceGlb": "./refined/sofa_soft.glb",
+  "sourceNode": "Individual seat cushion",
+  "enabled": true,
+  "note": "A 沙发软包：超椭球鼓包+捏褶+滚边中缝 2026-12-06, 2688 verts"
+ },
+ {
+  "targetNode": "Individual seat cushion.001",
+  "sourceGlb": "./refined/sofa_soft.glb",
+  "sourceNode": "Individual seat cushion.001",
+  "enabled": true,
+  "note": "A 沙发软包：超椭球鼓包+捏褶+滚边中缝 2026-12-06, 2688 verts"
+ },
+ {
+  "targetNode": "Individual seat cushion.002",
+  "sourceGlb": "./refined/sofa_soft.glb",
+  "sourceNode": "Individual seat cushion.002",
+  "enabled": true,
+  "note": "A 沙发软包：超椭球鼓包+捏褶+滚边中缝 2026-12-06, 2688 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_pot",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_pot",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 1080 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_soil",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_soil",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 450 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_pot",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_pot",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 1080 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_soil",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_soil",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 450 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_stem",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_stem",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 416 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_stem.001",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_stem.001",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 416 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_stem.002",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_stem.002",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 416 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_stem.003",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_stem.003",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 416 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_stem.004",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_stem.004",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 416 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_stem.005",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_stem.005",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 416 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_stem.006",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_stem.006",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 416 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_stem",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_stem",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_stem.001",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_stem.001",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_stem.002",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_stem.002",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_stem.003",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_stem.003",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_stem.004",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_stem.004",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_stem.005",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_stem.005",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_stem.006",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_stem.006",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.001",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.001",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.002",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.002",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.003",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.003",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.004",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.004",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.005",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.005",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.006",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.006",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.007",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.007",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.008",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.008",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.009",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.009",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.010",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.010",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.011",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.011",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.012",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.012",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_LIVING_leaf.013",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_LIVING_leaf.013",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.001",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.001",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.002",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.002",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.003",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.003",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.004",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.004",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.005",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.005",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.006",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.006",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.007",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.007",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.008",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.008",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.009",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.009",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.010",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.010",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.011",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.011",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.012",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.012",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "PLANT_OFFICE_leaf.013",
+  "sourceGlb": "./refined/plants.glb",
+  "sourceNode": "PLANT_OFFICE_leaf.013",
+  "enabled": true,
+  "note": "A 植物：手作陶盆+颗粒土+节间茎+卷曲叶片 2026-12-06, 312 verts"
+ },
+ {
+  "targetNode": "Dining vase",
+  "sourceGlb": "./refined/vase_dining.glb",
+  "sourceNode": "Dining vase",
+  "enabled": true,
+  "note": "A 餐桌花瓶：手作不规则回转+瓶口内壁 2026-12-06, 1200 verts"
+ },
+ {
+  "targetNode": "Rug",
+  "sourceGlb": "./refined/rug.glb",
+  "sourceNode": "Rug",
+  "enabled": true,
+  "note": "B 地毯：绒簇起伏面+圆角包边 2026-12-06, 12400 verts"
+ },
+ {
+  "targetNode": "Rug border",
+  "sourceGlb": "./refined/rug.glb",
+  "sourceNode": "Rug border",
+  "enabled": true,
+  "note": "B 地毯：绒簇起伏面+圆角包边 2026-12-06, 384 verts"
+ },
+ {
+  "targetNode": "Rug border.001",
+  "sourceGlb": "./refined/rug.glb",
+  "sourceNode": "Rug border.001",
+  "enabled": true,
+  "note": "B 地毯：绒簇起伏面+圆角包边 2026-12-06, 384 verts"
+ },
+ {
+  "targetNode": "Folded cotton towel",
+  "sourceGlb": "./refined/towel.glb",
+  "sourceNode": "Folded cotton towel",
+  "enabled": true,
+  "note": "B 毛巾：多层垂布折边+车木杆件 2026-12-06, 5544 verts"
+ },
+ {
+  "targetNode": "Towel rail",
+  "sourceGlb": "./refined/towel.glb",
+  "sourceNode": "Towel rail",
+  "enabled": true,
+  "note": "B 毛巾：多层垂布折边+车木杆件 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "Towel bracket",
+  "sourceGlb": "./refined/towel.glb",
+  "sourceNode": "Towel bracket",
+  "enabled": true,
+  "note": "B 毛巾：多层垂布折边+车木杆件 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "Towel bracket.001",
+  "sourceGlb": "./refined/towel.glb",
+  "sourceNode": "Towel bracket.001",
+  "enabled": true,
+  "note": "B 毛巾：多层垂布折边+车木杆件 2026-12-06, 240 verts"
+ },
+ {
+  "targetNode": "Fabric lampshade",
+  "sourceGlb": "./refined/lampshades.glb",
+  "sourceNode": "Fabric lampshade",
+  "enabled": true,
+  "note": "B 灯罩：织物截锥+口圈+乳白半球 2026-12-06, 2160 verts"
+ },
+ {
+  "targetNode": "Pendant shade",
+  "sourceGlb": "./refined/lampshades.glb",
+  "sourceNode": "Pendant shade",
+  "enabled": true,
+  "note": "B 灯罩：织物截锥+口圈+乳白半球 2026-12-06, 1760 verts"
+ },
+ {
+  "targetNode": "WIN_LIVING_curtain",
+  "sourceGlb": "./refined/curtains.glb",
+  "sourceNode": "WIN_LIVING_curtain",
+  "enabled": true,
+  "note": "B 窗帘：顶收底展深褶+下摆微摆 2026-12-06, 6760 verts"
+ },
+ {
+  "targetNode": "WIN_LIVING_curtain.001",
+  "sourceGlb": "./refined/curtains.glb",
+  "sourceNode": "WIN_LIVING_curtain.001",
+  "enabled": true,
+  "note": "B 窗帘：顶收底展深褶+下摆微摆 2026-12-06, 6760 verts"
+ },
+ {
+  "targetNode": "WIN_OFFICE_curtain",
+  "sourceGlb": "./refined/curtains.glb",
+  "sourceNode": "WIN_OFFICE_curtain",
+  "enabled": true,
+  "note": "B 窗帘：顶收底展深褶+下摆微摆 2026-12-06, 6760 verts"
+ },
+ {
+  "targetNode": "WIN_OFFICE_curtain.001",
+  "sourceGlb": "./refined/curtains.glb",
+  "sourceNode": "WIN_OFFICE_curtain.001",
+  "enabled": true,
+  "note": "B 窗帘：顶收底展深褶+下摆微摆 2026-12-06, 6760 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_00_leg",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_00_leg",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_00_leg.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_00_leg.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_00_leg.002",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_00_leg.002",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_00_leg.003",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_00_leg.003",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_00_backpost",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_00_backpost",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_00_backpost.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_00_backpost.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_01_leg",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_01_leg",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_01_leg.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_01_leg.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_01_leg.002",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_01_leg.002",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_01_leg.003",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_01_leg.003",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_01_backpost",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_01_backpost",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_01_backpost.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_01_backpost.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_02_leg",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_02_leg",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_02_leg.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_02_leg.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_02_leg.002",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_02_leg.002",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_02_leg.003",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_02_leg.003",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_02_backpost",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_02_backpost",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_02_backpost.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_02_backpost.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_03_leg",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_03_leg",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_03_leg.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_03_leg.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_03_leg.002",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_03_leg.002",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_03_leg.003",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_03_leg.003",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_03_backpost",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_03_backpost",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_03_backpost.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_D_03_backpost.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_OFFICE_leg",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_OFFICE_leg",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_OFFICE_leg.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_OFFICE_leg.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_OFFICE_leg.002",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_OFFICE_leg.002",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_OFFICE_leg.003",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_OFFICE_leg.003",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_OFFICE_backpost",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_OFFICE_backpost",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "CHAIR_OFFICE_backpost.001",
+  "sourceGlb": "./refined/chair_wood.glb",
+  "sourceNode": "CHAIR_OFFICE_backpost.001",
+  "enabled": true,
+  "note": "B 椅腿/背柱：锥形车木+装饰环 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "Induction surface",
+  "sourceGlb": "./refined/hob_surface.glb",
+  "sourceNode": "Induction surface",
+  "enabled": true,
+  "note": "D 电磁炉：圆角玻璃面板 2026-12-06, 384 verts"
+ },
+ {
+  "targetNode": "Removable bottle lid",
+  "sourceGlb": "./refined/bottle_lid.glb",
+  "sourceNode": "Removable bottle lid",
+  "enabled": true,
+  "note": "D 瓶盖：滚花旋盖+顶圈 2026-12-06, 1114 verts"
+ },
+ {
+  "targetNode": "LIGHT_BED_housing",
+  "sourceGlb": "./refined/light_bed.glb",
+  "sourceNode": "LIGHT_BED_housing",
+  "enabled": true,
+  "note": "D 吸顶灯：车削外壳+微拱扩散片 2026-12-06, 576 verts"
+ },
+ {
+  "targetNode": "LIGHT_BED_diffuser",
+  "sourceGlb": "./refined/light_bed.glb",
+  "sourceNode": "LIGHT_BED_diffuser",
+  "enabled": true,
+  "note": "D 吸顶灯：车削外壳+微拱扩散片 2026-12-06, 577 verts"
+ },
+ {
+  "targetNode": "Sofa upholstered base",
+  "sourceGlb": "./refined/sofa_body.glb",
+  "sourceNode": "Sofa upholstered base",
+  "enabled": true,
+  "note": "E 沙发本体：软包鼓包+中缝+车木脚 2026-12-06, 3872 verts"
+ },
+ {
+  "targetNode": "Sofa back",
+  "sourceGlb": "./refined/sofa_body.glb",
+  "sourceNode": "Sofa back",
+  "enabled": true,
+  "note": "E 沙发本体：软包鼓包+中缝+车木脚 2026-12-06, 4224 verts"
+ },
+ {
+  "targetNode": "Sofa arm",
+  "sourceGlb": "./refined/sofa_body.glb",
+  "sourceNode": "Sofa arm",
+  "enabled": true,
+  "note": "E 沙发本体：软包鼓包+中缝+车木脚 2026-12-06, 3520 verts"
+ },
+ {
+  "targetNode": "Sofa arm.001",
+  "sourceGlb": "./refined/sofa_body.glb",
+  "sourceNode": "Sofa arm.001",
+  "enabled": true,
+  "note": "E 沙发本体：软包鼓包+中缝+车木脚 2026-12-06, 3520 verts"
+ },
+ {
+  "targetNode": "Sofa foot",
+  "sourceGlb": "./refined/sofa_body.glb",
+  "sourceNode": "Sofa foot",
+  "enabled": true,
+  "note": "E 沙发本体：软包鼓包+中缝+车木脚 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "Sofa foot.001",
+  "sourceGlb": "./refined/sofa_body.glb",
+  "sourceNode": "Sofa foot.001",
+  "enabled": true,
+  "note": "E 沙发本体：软包鼓包+中缝+车木脚 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "Sofa foot.002",
+  "sourceGlb": "./refined/sofa_body.glb",
+  "sourceNode": "Sofa foot.002",
+  "enabled": true,
+  "note": "E 沙发本体：软包鼓包+中缝+车木脚 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "Sofa foot.003",
+  "sourceGlb": "./refined/sofa_body.glb",
+  "sourceNode": "Sofa foot.003",
+  "enabled": true,
+  "note": "E 沙发本体：软包鼓包+中缝+车木脚 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_00_seat",
+  "sourceGlb": "./refined/chair_seats.glb",
+  "sourceNode": "CHAIR_D_00_seat",
+  "enabled": true,
+  "note": "E 椅座垫：软包鼓包+座面滚边 2026-12-06, 3232 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_01_seat",
+  "sourceGlb": "./refined/chair_seats.glb",
+  "sourceNode": "CHAIR_D_01_seat",
+  "enabled": true,
+  "note": "E 椅座垫：软包鼓包+座面滚边 2026-12-06, 3232 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_02_seat",
+  "sourceGlb": "./refined/chair_seats.glb",
+  "sourceNode": "CHAIR_D_02_seat",
+  "enabled": true,
+  "note": "E 椅座垫：软包鼓包+座面滚边 2026-12-06, 3232 verts"
+ },
+ {
+  "targetNode": "CHAIR_D_03_seat",
+  "sourceGlb": "./refined/chair_seats.glb",
+  "sourceNode": "CHAIR_D_03_seat",
+  "enabled": true,
+  "note": "E 椅座垫：软包鼓包+座面滚边 2026-12-06, 3232 verts"
+ },
+ {
+  "targetNode": "CHAIR_OFFICE_seat",
+  "sourceGlb": "./refined/chair_seats.glb",
+  "sourceNode": "CHAIR_OFFICE_seat",
+  "enabled": true,
+  "note": "E 椅座垫：软包鼓包+座面滚边 2026-12-06, 3232 verts"
+ },
+ {
+  "targetNode": "Oval coffee top",
+  "sourceGlb": "./refined/coffee_top.glb",
+  "sourceNode": "Oval coffee top",
+  "enabled": true,
+  "note": "E 茶几面：超椭圆轮廓+圆润侧边+微拱 2026-12-06, 1346 verts"
+ },
+ {
+  "targetNode": "Dining dried stems",
+  "sourceGlb": "./refined/dried_stems.glb",
+  "sourceNode": "Dining dried stems",
+  "enabled": true,
+  "note": "E 干枝：细锥杆+自然折点 2026-12-06, 720 verts"
+ },
+ {
+  "targetNode": "Dining dried stems.001",
+  "sourceGlb": "./refined/dried_stems.glb",
+  "sourceNode": "Dining dried stems.001",
+  "enabled": true,
+  "note": "E 干枝：细锥杆+自然折点 2026-12-06, 720 verts"
+ },
+ {
+  "targetNode": "Dining dried stems.002",
+  "sourceGlb": "./refined/dried_stems.glb",
+  "sourceNode": "Dining dried stems.002",
+  "enabled": true,
+  "note": "E 干枝：细锥杆+自然折点 2026-12-06, 720 verts"
+ },
+ {
+  "targetNode": "Dining dried stems.003",
+  "sourceGlb": "./refined/dried_stems.glb",
+  "sourceNode": "Dining dried stems.003",
+  "enabled": true,
+  "note": "E 干枝：细锥杆+自然折点 2026-12-06, 720 verts"
+ },
+ {
+  "targetNode": "Ceramic dinner plate",
+  "sourceGlb": "./refined/tableware.glb",
+  "sourceNode": "Ceramic dinner plate",
+  "enabled": true,
+  "note": "E 餐具：盘卷沿+杯壁厚+杯耳弯管 2026-12-06, 1056 verts"
+ },
+ {
+  "targetNode": "Open ceramic cup",
+  "sourceGlb": "./refined/tableware.glb",
+  "sourceNode": "Open ceramic cup",
+  "enabled": true,
+  "note": "E 餐具：盘卷沿+杯壁厚+杯耳弯管 2026-12-06, 1040 verts"
+ },
+ {
+  "targetNode": "Open ceramic cup.001",
+  "sourceGlb": "./refined/tableware.glb",
+  "sourceNode": "Open ceramic cup.001",
+  "enabled": true,
+  "note": "E 餐具：盘卷沿+杯壁厚+杯耳弯管 2026-12-06, 1040 verts"
+ },
+ {
+  "targetNode": "Cup open handle",
+  "sourceGlb": "./refined/tableware.glb",
+  "sourceNode": "Cup open handle",
+  "enabled": true,
+  "note": "E 餐具：盘卷沿+杯壁厚+杯耳弯管 2026-12-06, 784 verts"
+ },
+ {
+  "targetNode": "Cup open handle.001",
+  "sourceGlb": "./refined/tableware.glb",
+  "sourceNode": "Cup open handle.001",
+  "enabled": true,
+  "note": "E 餐具：盘卷沿+杯壁厚+杯耳弯管 2026-12-06, 784 verts"
+ },
+ {
+  "targetNode": "Bottle open body",
+  "sourceGlb": "./refined/containers.glb",
+  "sourceNode": "Bottle open body",
+  "enabled": true,
+  "note": "E 瓶罐：回转瓶身+泵头+海绵孔隙+食品盒 2026-12-06, 1120 verts"
+ },
+ {
+  "targetNode": "Soap bottle",
+  "sourceGlb": "./refined/containers.glb",
+  "sourceNode": "Soap bottle",
+  "enabled": true,
+  "note": "E 瓶罐：回转瓶身+泵头+海绵孔隙+食品盒 2026-12-06, 960 verts"
+ },
+ {
+  "targetNode": "Soap pump",
+  "sourceGlb": "./refined/containers.glb",
+  "sourceNode": "Soap pump",
+  "enabled": true,
+  "note": "E 瓶罐：回转瓶身+泵头+海绵孔隙+食品盒 2026-12-06, 548 verts"
+ },
+ {
+  "targetNode": "Sponge",
+  "sourceGlb": "./refined/containers.glb",
+  "sourceNode": "Sponge",
+  "enabled": true,
+  "note": "E 瓶罐：回转瓶身+泵头+海绵孔隙+食品盒 2026-12-06, 2304 verts"
+ },
+ {
+  "targetNode": "Fridge removable food box",
+  "sourceGlb": "./refined/containers.glb",
+  "sourceNode": "Fridge removable food box",
+  "enabled": true,
+  "note": "E 瓶罐：回转瓶身+泵头+海绵孔隙+食品盒 2026-12-06, 384 verts"
+ },
+ {
+  "targetNode": "Open toilet bowl",
+  "sourceGlb": "./refined/sanitary.glb",
+  "sourceNode": "Open toilet bowl",
+  "enabled": true,
+  "note": "E 卫浴：盆体内腔+盖板+水槽弧底+滤孔篮 2026-12-06, 2880 verts"
+ },
+ {
+  "targetNode": "Toilet lid",
+  "sourceGlb": "./refined/sanitary.glb",
+  "sourceNode": "Toilet lid",
+  "enabled": true,
+  "note": "E 卫浴：盆体内腔+盖板+水槽弧底+滤孔篮 2026-12-06, 3200 verts"
+ },
+ {
+  "targetNode": "Sink bowl bottom",
+  "sourceGlb": "./refined/sanitary.glb",
+  "sourceNode": "Sink bowl bottom",
+  "enabled": true,
+  "note": "E 卫浴：盆体内腔+盖板+水槽弧底+滤孔篮 2026-12-06, 1625 verts"
+ },
+ {
+  "targetNode": "Drain basket",
+  "sourceGlb": "./refined/sanitary.glb",
+  "sourceNode": "Drain basket",
+  "enabled": true,
+  "note": "E 卫浴：盆体内腔+盖板+水槽弧底+滤孔篮 2026-12-06, 1422 verts"
+ },
+ {
+  "targetNode": "Faucet base",
+  "sourceGlb": "./refined/faucets.glb",
+  "sourceNode": "Faucet base",
+  "enabled": true,
+  "note": "E 龙头：鹅颈弯管+基座+拨杆+波纹软管 2026-12-06, 658 verts"
+ },
+ {
+  "targetNode": "Gooseneck faucet",
+  "sourceGlb": "./refined/faucets.glb",
+  "sourceNode": "Gooseneck faucet",
+  "enabled": true,
+  "note": "E 龙头：鹅颈弯管+基座+拨杆+波纹软管 2026-12-06, 1980 verts"
+ },
+ {
+  "targetNode": "Vanity faucet",
+  "sourceGlb": "./refined/faucets.glb",
+  "sourceNode": "Vanity faucet",
+  "enabled": true,
+  "note": "E 龙头：鹅颈弯管+基座+拨杆+波纹软管 2026-12-06, 1536 verts"
+ },
+ {
+  "targetNode": "Mixer handle",
+  "sourceGlb": "./refined/faucets.glb",
+  "sourceNode": "Mixer handle",
+  "enabled": true,
+  "note": "E 龙头：鹅颈弯管+基座+拨杆+波纹软管 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "Reading lamp flex",
+  "sourceGlb": "./refined/faucets.glb",
+  "sourceNode": "Reading lamp flex",
+  "enabled": true,
+  "note": "E 龙头：鹅颈弯管+基座+拨杆+波纹软管 2026-12-06, 2400 verts"
+ },
+ {
+  "targetNode": "Shower riser",
+  "sourceGlb": "./refined/faucets.glb",
+  "sourceNode": "Shower riser",
+  "enabled": true,
+  "note": "E 龙头：鹅颈弯管+基座+拨杆+波纹软管 2026-12-06, 1920 verts"
+ },
+ {
+  "targetNode": "Fridge handle",
+  "sourceGlb": "./refined/hardware_metal.glb",
+  "sourceNode": "Fridge handle",
+  "enabled": true,
+  "note": "E 五金：车削把手+吊杆+波纹排烟管 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "Fridge handle.001",
+  "sourceGlb": "./refined/hardware_metal.glb",
+  "sourceNode": "Fridge handle.001",
+  "enabled": true,
+  "note": "E 五金：车削把手+吊杆+波纹排烟管 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "Microwave handle",
+  "sourceGlb": "./refined/hardware_metal.glb",
+  "sourceNode": "Microwave handle",
+  "enabled": true,
+  "note": "E 五金：车削把手+吊杆+波纹排烟管 2026-12-06, 448 verts"
+ },
+ {
+  "targetNode": "Drawer handle",
+  "sourceGlb": "./refined/hardware_metal.glb",
+  "sourceNode": "Drawer handle",
+  "enabled": true,
+  "note": "E 五金：车削把手+吊杆+波纹排烟管 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "Drawer handle.001",
+  "sourceGlb": "./refined/hardware_metal.glb",
+  "sourceNode": "Drawer handle.001",
+  "enabled": true,
+  "note": "E 五金：车削把手+吊杆+波纹排烟管 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "Drawer handle.002",
+  "sourceGlb": "./refined/hardware_metal.glb",
+  "sourceNode": "Drawer handle.002",
+  "enabled": true,
+  "note": "E 五金：车削把手+吊杆+波纹排烟管 2026-12-06, 336 verts"
+ },
+ {
+  "targetNode": "Pendant suspension",
+  "sourceGlb": "./refined/hardware_metal.glb",
+  "sourceNode": "Pendant suspension",
+  "enabled": true,
+  "note": "E 五金：车削把手+吊杆+波纹排烟管 2026-12-06, 50 verts"
+ },
+ {
+  "targetNode": "Hood exhaust duct",
+  "sourceGlb": "./refined/hardware_metal.glb",
+  "sourceNode": "Hood exhaust duct",
+  "enabled": true,
+  "note": "E 五金：车削把手+吊杆+波纹排烟管 2026-12-06, 3904 verts"
+ }
+]

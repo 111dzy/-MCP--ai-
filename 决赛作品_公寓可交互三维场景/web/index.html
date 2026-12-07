@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LH_15808 公寓 · 可交互漫游</title>
+<!-- 内联 favicon：避免浏览器自动请求 /favicon.ico 产生 404，同时不增加离线包文件 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1116'/%3E%3Cpath d='M6 15 16 7l10 8v10H6z' fill='none' stroke='%234c9aff' stroke-width='2.4'/%3E%3Crect x='13' y='18' width='6' height='7' fill='%2334d399'/%3E%3C/svg%3E">
+<style>
+  :root { --bg:#0e1116; --panel:rgba(18,22,28,0.86); --text:#e8eaed; --muted:#9aa0a6; --accent:#4c9aff; --accent2:#34d399; --danger:#f87171; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:100%; height:100%; overflow:hidden; background:var(--bg); font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif; color:var(--text); }
+  #c { position:fixed; inset:0; display:block; }
+  #hud { position:fixed; left:16px; top:16px; pointer-events:none; z-index:10; }
+  #hud .title { font-size:16px; font-weight:600; letter-spacing:.5px; }
+  #hud .sub { font-size:12px; color:var(--muted); margin-top:4px; }
+  #cross { position:fixed; left:50%; top:50%; width:6px; height:6px; margin:-3px; border-radius:50%; background:var(--text); opacity:.8; pointer-events:none; z-index:10; }
+  #hint { position:fixed; left:50%; bottom:80px; transform:translateX(-50%); background:var(--panel); padding:8px 16px; border-radius:8px; font-size:13px; pointer-events:none; z-index:10; opacity:0; transition:opacity .2s; white-space:nowrap; }
+  #hint.show { opacity:1; }
+  #panel { position:fixed; right:16px; top:16px; width:280px; background:var(--panel); border-radius:12px; padding:16px; z-index:20; backdrop-filter:blur(8px); }
+  #panel h2 { font-size:14px; font-weight:600; margin-bottom:12px; }
+  #panel .row { font-size:13px; line-height:1.7; color:var(--muted); }
+  #panel .row b { color:var(--text); font-weight:600; }
+  #panel .sec { margin-top:14px; padding-top:12px; border-top:1px solid rgba(255,255,255,.08); }
+  #panel .btn { display:block; width:100%; text-align:left; font-size:13px; padding:7px 10px; margin-top:6px; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); border-radius:8px; color:var(--text); cursor:pointer; transition:background .15s; }
+  #panel .btn:hover { background:rgba(255,255,255,.12); }
+  #panel .btn.on { background:rgba(52,211,153,.15); border-color:rgba(52,211,153,.4); color:var(--accent2); }
+  #start { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px; background:rgba(10,13,18,.9); z-index:90; cursor:pointer; }
+  #start h1 { font-size:22px; font-weight:600; }
+  #start p { font-size:13px; color:var(--muted); }
+  #start .keys { font-size:12px; color:var(--muted); line-height:1.8; text-align:center; }
+  #start .keys b { color:var(--text); background:rgba(255,255,255,.08); padding:2px 8px; border-radius:4px; }
+  #load { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; background:var(--bg); z-index:100; transition:opacity .4s; }
+  #load .bar { width:240px; height:4px; background:rgba(255,255,255,.1); border-radius:2px; overflow:hidden; }
+  #load .bar i { display:block; height:100%; width:0; background:var(--accent); transition:width .2s; }
+  #load p { font-size:13px; color:var(--muted); }
+  #load.hide { opacity:0; pointer-events:none; }
+  #err { position:fixed; inset:0; display:none; flex-direction:column; align-items:center; justify-content:center; gap:12px; background:var(--bg); z-index:110; padding:24px; text-align:center; }
+  #err code { font-size:12px; color:var(--danger); background:rgba(248,113,113,.1); padding:8px 12px; border-radius:8px; max-width:90%; word-break:break-all; }
+  #fps { position:fixed; right:16px; bottom:16px; font-size:11px; color:var(--muted); z-index:10; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud">
+  <div class="title">LH_15808 公寓</div>
+  <div class="sub" id="hudsub">第一人称漫游 · 点击物件交互</div>
+</div>
+<div id="cross"></div>
+<div id="hint"></div>
+
+<div id="panel">
+  <h2>交互对象</h2>
+  <div class="row" id="objinfo">未选中对象</div>
+  <div class="sec">
+    <div class="row"><b>操作</b></div>
+    <button class="btn" id="act-toggle">交互（E）</button>
+    <button class="btn" id="act-toggle2">次级动作（冷热转向等）</button>
+    <button class="btn" id="act-reset">重置选中对象</button>
+  </div>
+  <div class="sec">
+    <div class="row"><b>快捷</b></div>
+    <button class="btn" id="act-alllight">全部灯 开/关</button>
+    <button class="btn" id="act-alldoor">全部门 开/关</button>
+  </div>
+  <div class="sec">
+    <div class="row" id="stat">对象 0</div>
+  </div>
+</div>
+
+<div id="fps"></div>
+
+<div id="start">
+  <h1>LH_15808 公寓</h1>
+  <p>点击进入开始漫游（若浏览器拒绝锁定鼠标，会自动切换为拖拽视角）</p>
+  <div class="keys">
+    <b>W A S D</b> 移动 &nbsp; <b>鼠标 / 左键拖拽</b> 视角 &nbsp; <b>点击</b> 选中 &nbsp; <b>E</b> 开关/开合 &nbsp; <b>Esc</b> 释放鼠标
+  </div>
+</div>
+
+<div id="load">
+  <div class="bar"><i id="pbar"></i></div>
+  <p id="pload">加载模型…</p>
+</div>
+<div id="err">
+  <p>加载失败，请检查 GLB 文件是否存在</p>
+  <code id="errmsg"></code>
+  <p style="font-size:12px;color:var(--muted)">请通过本地 HTTP 服务器访问（不要直接双击打开）</p>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three.module.js",
+    "three/addons/": "./vendor/jsm/"
+  }
+}
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { PointerLockControls } from 'three/addons/controls/PointerLockControls.js';
+import { createProceduralMaterial } from './modules/procedural_material.js';
+import { InteractionRuntime, sanitizeNodeName, findNodeByName } from './modules/interaction.js';
+import { CollisionWorld, FLOOR_Y } from './modules/collision.js';
+import { batchStatics } from './modules/static_batch.js';
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias:true, powerPreference:'high-performance' });
+// 自适应分辨率：高分屏（DPR 2~3）直接按 2 倍渲染，逐像素的程序化材质会吃掉一半帧率。
+// 上限 1.5，帧时间长期偏高时再往下退，长期宽裕再升回来。
+const DPR_CAP = 1.5;
+const dprBase = Math.min(window.devicePixelRatio || 1, DPR_CAP);
+let dprNow = dprBase;
+renderer.setPixelRatio(dprNow);
+// 自适应分辨率开关：URL 加 ?noadapt 可固定分辨率（验收截图用）
+const ADAPTIVE = !new URLSearchParams(location.search).has('noadapt');
+renderer.setSize(innerWidth, innerHeight);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+// 曝光：1.0 时白墙/台面会大片剪切为纯白（实测 6% 像素贴到 255），
+// 降到 0.88 让高光回到有层次的区间，室内更"实"。
+renderer.toneMappingExposure = 0.88;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0e1116);
+scene.fog = new THREE.Fog(0x0e1116, 15, 60);
+
+const camera = new THREE.PerspectiveCamera(70, innerWidth/innerHeight, 0.1, 200);
+camera.position.set(2.5, 0.2, 6.5);
+
+// 光照
+const hemi = new THREE.HemisphereLight(0xffffff, 0x3a3a3a, 0.5);
+scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xffffff, 0.8);
+sun.position.set(5, 12, 5);
+scene.add(sun);
+
+let controls;
+let glbScene = null;
+let runtime = null;
+let clock = new THREE.Clock();
+let raycaster = new THREE.Raycaster();
+// 逐帧复用的临时对象，避免每帧 new Vector3 触发 GC 抖动
+const _fwd = new THREE.Vector3();
+const _right = new THREE.Vector3();
+const _UP = new THREE.Vector3(0, 1, 0);
+const _prevPos = new THREE.Vector3();
+let _frameT = performance.now();
+let _perfAcc = 0, _perfN = 0;
+let pointer = new THREE.Vector2();
+let selected = null;
+let selectedNode = null;
+let selectedSlot = 0;
+let materialParams = {};
+let actionsData = [];
+const procCache = new Map();
+
+// 碰撞相关：CollisionWorld 按 GLB 实际几何建 AABB 障碍集（墙 + 家具 + 门扇动态盒）
+let collision = null;
+const PLAYER_RADIUS = 0.24;   // 人体半径：0.3 在卧室 0.9m 过道里只剩 0.3m 可走，太闷
+const PLAYER_HEIGHT = 1.6;
+const EYE_HEIGHT = 1.5;
+let velocity = new THREE.Vector3();
+let moveDir = { f:0, r:0 };
+
+// 视角控制：优先指针锁定，锁定失败（iframe / 无头 / 权限拒绝）自动降级为拖拽视角
+const view = {
+  yaw: 0, pitch: 0,
+  dragging: false, lastX: 0, lastY: 0,
+  dragDist: 0,
+  mode: 'drag',            // 'lock' | 'drag'
+  sensitivity: 0.0022,
+};
+
+// ---- 加载材质参数与交互数据 ----
+async function loadJSON(url){ const r = await fetch(url); return r.json(); }
+
+function collectNodes(root){
+  // 已被 interaction.js 处理，这里只做材质替换
+}
+
+// 程序化材质替换：按材质名匹配，替换成 shader
+// 木纹材质（param.wood）需要逐对象 uniform（世界缩放 / 纹理方向），
+// 因此每个 mesh 克隆一份共享 program 的材质实例；非木纹仍全场景共享单实例。
+const _wq = new THREE.Quaternion();
+const _ws = new THREE.Vector3();
+const _wp = new THREE.Vector3();
+function woodInstance(base, o){
+  const inst = base.clone();          // uniforms 深拷贝，program 按 shader 源码缓存共享
+  inst.name = base.name;
+  o.updateWorldMatrix(true, false);
+  o.matrixWorld.decompose(_wp, _wq, _ws);
+  inst.uniforms.uNodeScale.value.copy(_ws);
+  // 纹理方向：地板强制沿板条长边 X；其余取局部最长轴（门/侧板→Y，台面/抽屉→X）
+  const param = materialParams[base.name];
+  const w = param && param.wood;
+  let dir = (w && w.grain_dir) || null;
+  if (!dir) {
+    const g = o.geometry;
+    if (!g.boundingBox) g.computeBoundingBox();
+    const sz = g.boundingBox.getSize(new THREE.Vector3());
+    dir = (sz.y >= sz.x && sz.y >= sz.z) ? [0,1,0]
+        : (sz.z >= sz.x && sz.z >= sz.y) ? [0,0,1] : [1,0,0];
+    if (w && w.plank) dir = [1,0,0];  // 地板板条恒沿 X
+  }
+  inst.uniforms.uGrainDir.value.set(dir[0], dir[1], dir[2]);
+  return inst;
+}
+function applyProceduralMaterials(root){
+  let replaced = 0;
+  root.traverse(o => {
+    if (!o.isMesh) return;
+    const mats = Array.isArray(o.material) ? o.material : [o.material];
+    for (let i = 0; i < mats.length; i++) {
+      const m = mats[i];
+      if (!m || !m.name) continue;
+      const param = materialParams[m.name];
+      if (param) {
+        // 同名材质只建一次，保证 420 块地板共享同一 shader program
+        let nm = procCache.get(m.name);
+        if (!nm) {
+          nm = createProceduralMaterial(param);
+          nm.name = m.name;
+          // GLB 中程序化材质均未写 baseColorFactor（默认白），无需再乘
+          procCache.set(m.name, nm);
+        }
+        mats[i] = nm.userData.isWood ? woodInstance(nm, o) : nm;
+        replaced++;
+      }
+    }
+    o.material = Array.isArray(o.material) ? mats : mats[0];
+  });
+  return replaced;
+}
+
+// ── 对象级几何覆盖（交接包第四节替换管线）────────────────────────────
+// 铁律：主 GLB 永不修改。精细化几何放在 ./refined/*.glb，运行时按 name 找到
+// 主场景同名对象，**只替换 geometry 与 material**，name / position / rotation /
+// scale / userData 全部保留 —— 交互索引、运动学轴、碰撞盒都挂在节点上，
+// 一旦改名或动变换，交互就断、家具就错位。
+//
+// 精细几何是在「目标节点的局部坐标系」里建的（局部包围盒已逐个校验与主 GLB 吻合），
+// 所以这里不需要任何补偿变换，直接换 geometry 即可。
+//
+// 回滚：把 replacements.json 里对应条目 enabled 改 false（或整条删除）。
+let refineStats = null;
+
+async function applyReplacements(root){
+  const t0 = performance.now();
+  let entries;
+  try {
+    entries = await loadJSON('./replacements.json');
+  } catch (e) {
+    console.warn('replacements.json 不可用，跳过精细替换:', e.message || e);
+    refineStats = { entries: 0, applied: 0, skipped: [], reason: 'no-manifest' };
+    return refineStats;
+  }
+  if (!Array.isArray(entries)) entries = entries.replacements || [];
+
+  // 主场景现有材质按名索引：精细件复用主场景同名材质实例，
+  // 保证材质总数不膨胀、自发光基线与灯光开关行为完全不变。
+  const matByName = new Map();
+  root.traverse(o => {
+    if (!o.isMesh) return;
+    const ms = Array.isArray(o.material) ? o.material : [o.material];
+    for (const m of ms) if (m && m.name && !matByName.has(m.name)) matByName.set(m.name, m);
+  });
+
+  // 按源 GLB 分组，每个小文件只加载一次
+  const byGlb = new Map();
+  for (const r of entries) {
+    if (r.enabled === false) continue;
+    if (!byGlb.has(r.sourceGlb)) byGlb.set(r.sourceGlb, []);
+    byGlb.get(r.sourceGlb).push(r);
+  }
+
+  const loader = new GLTFLoader();
+  const loadGlb = (url) => new Promise((res, rej) => loader.load(url, res, undefined, rej));
+
+  // 并发闸：一次性并发拉 20 个小 GLB 会打满轻量静态服务的连接队列，
+  // 实测出现 ERR_CONNECTION_REFUSED 导致整包 5 个对象静默丢失。
+  // 限并发 4 + 失败退避重试 2 次，保证「登记即生效」不依赖服务端并发能力。
+  const GLB_CONCURRENCY = 4;
+  async function loadGlbRetry(url, tries = 3) {
+    let lastErr;
+    for (let i = 0; i < tries; i++) {
+      try { return await loadGlb(url); }
+      catch (e) {
+        lastErr = e;
+        if (i < tries - 1) await new Promise(r => setTimeout(r, 120 * (i + 1)));
+      }
+    }
+    throw lastErr;
+  }
+
+  const sources = new Map();
+  const urls = [...byGlb.keys()];
+  let cursor = 0;
+  async function worker() {
+    while (cursor < urls.length) {
+      const url = urls[cursor++];
+      try {
+        const g = await loadGlbRetry(url);
+        const byName = new Map();
+        g.scene.traverse(o => { if (o.isMesh) byName.set(sanitizeNodeName(o.name), o); });
+        sources.set(url, byName);
+      } catch (e) {
+        console.warn('精细 GLB 加载失败:', url, e.message || e);
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: Math.min(GLB_CONCURRENCY, urls.length) }, worker));
+
+  const applied = [];
+  const skipped = [];
+  let vertsBefore = 0, vertsAfter = 0;
+
+  for (const [url, list] of byGlb) {
+    const src = sources.get(url);
+    for (const r of list) {
+      const key = sanitizeNodeName(r.targetNode);
+      let dst = findNodeByName(root, key);
+      // 多 primitive 目标会被 GLTFLoader 建成 Group，取其唯一 Mesh 子节点
+      if (dst && !dst.isMesh) {
+        const kids = [];
+        dst.traverse(o => { if (o.isMesh) kids.push(o); });
+        if (kids.length === 1) dst = kids[0];
+      }
+      if (!dst || !dst.isMesh) { skipped.push([r.targetNode, 'target-not-mesh']); continue; }
+      if (!src) { skipped.push([r.targetNode, 'source-glb-failed']); continue; }
+      const s = src.get(sanitizeNodeName(r.sourceNode || r.targetNode));
+      if (!s) { skipped.push([r.targetNode, 'source-node-missing']); continue; }
+
+      const oldGeo = dst.geometry;
+      vertsBefore += oldGeo.attributes.position ? oldGeo.attributes.position.count : 0;
+
+      // 只换几何：节点变换与 userData 一律不动
+      dst.geometry = s.geometry;
+      dst.geometry.computeBoundingBox();
+      dst.geometry.computeBoundingSphere();
+      vertsAfter += dst.geometry.attributes.position.count;
+
+      // 只换材质：优先复用主场景同名实例（含 13 个程序化 shader）
+      const srcMats = Array.isArray(s.material) ? s.material : [s.material];
+      const newMats = srcMats.map(m => (m && matByName.get(m.name)) || m);
+      dst.material = Array.isArray(s.material) ? newMats : newMats[0];
+
+      // 旧几何无人共享（已校验 102/102 单 primitive 且 mesh 不复用），可安全释放
+      if (oldGeo && oldGeo !== dst.geometry) oldGeo.dispose();
+
+      dst.userData._refined = { source: url, note: r.note || '' };
+      applied.push(dst);
+    }
+  }
+
+  // 材质覆盖后对被替换对象重跑程序化替换，确保 13 个 shader 仍然生效
+  let procHits = 0;
+  for (const o of applied) procHits += applyProceduralMaterials(o);
+
+  refineStats = {
+    entries: entries.length,
+    enabled: [...byGlb.values()].reduce((a, b) => a + b.length, 0),
+    applied: applied.length,
+    glbs: byGlb.size,
+    procHits,
+    vertsBefore, vertsAfter,
+    skipped,
+    ms: Math.round(performance.now() - t0),
+    names: applied.map(o => o.name),
+  };
+  console.log('精细替换:', refineStats.applied + '/' + refineStats.enabled,
+              '顶点', vertsBefore, '->', vertsAfter,
+              '程序化命中', procHits, '耗时', refineStats.ms + 'ms',
+              refineStats.skipped.length ? refineStats.skipped : '');
+  return refineStats;
+}
+
+function centerOf(obj){
+  const box = new THREE.Box3().setFromObject(obj);
+  return box.getCenter(new THREE.Vector3());
+}
+
+// ── 视角控制 ────────────────────────────────────────────────────────
+// PointerLockControls 在 r160 里对 pointerlockerror 只 console.error，没有兜底；
+// 预览 iframe / 无头浏览器 / 用户拒绝授权时 requestPointerLock 会失败，
+// 旧实现又把 setupPointer 与 WASD 全部硬挂在 controls.isLocked 上，
+// 结果就是「视角转不动、走不了、点不中」。这里做成双通道：
+//   · 锁定成功 -> PointerLockControls 接管（原生 FPS 手感）
+//   · 锁定失败 -> 鼠标左键拖拽转 yaw/pitch，WASD 与点选照常可用
+const _euler = new THREE.Euler(0, 0, 0, 'YXZ');
+
+function syncViewFromCamera(){
+  _euler.setFromQuaternion(camera.quaternion, 'YXZ');
+  view.yaw = _euler.y;
+  view.pitch = _euler.x;
+}
+
+function applyView(){
+  view.pitch = Math.max(-Math.PI/2 + 0.01, Math.min(Math.PI/2 - 0.01, view.pitch));
+  _euler.set(view.pitch, view.yaw, 0, 'YXZ');
+  camera.quaternion.setFromEuler(_euler);
+}
+
+function rotateView(dx, dy){
+  view.yaw   -= dx * view.sensitivity;
+  view.pitch -= dy * view.sensitivity;
+  applyView();
+}
+
+function setupControls(){
+  controls = new PointerLockControls(camera, document.body);
+  const startEl = document.getElementById('start');
+
+  startEl.addEventListener('click', ()=>{
+    startEl.style.display = 'none';
+    syncViewFromCamera();
+    try { controls.lock(); } catch (e) { enterDragMode(); }
+    // 锁定请求可能被静默拒绝：给一个短超时兜底
+    setTimeout(()=>{ if (!controls.isLocked) enterDragMode(); }, 250);
+  });
+
+  controls.addEventListener('lock', ()=>{
+    view.mode = 'lock';
+    startEl.style.display = 'none';
+    document.getElementById('hudsub').textContent = '第一人称漫游 · 鼠标视角 · 点击物件交互';
+  });
+  controls.addEventListener('unlock', ()=>{
+    // 退出锁定不弹回遮罩，直接降级为拖拽，避免用户被挡在门外
+    enterDragMode();
+  });
+  // PointerLockControls 自身没有 error 兜底，这里补上
+  document.addEventListener('pointerlockerror', ()=> enterDragMode(), false);
+
+  // 键盘移动（不再依赖 isLocked）
+  const keys = {};
+  addEventListener('keydown', e => {
+    keys[e.code] = true;
+    if (e.code === 'KeyE') { triggerSelected(); }
+    if (e.code === 'Escape' && view.mode === 'drag') { /* 保持拖拽模式 */ }
+  });
+  addEventListener('keyup', e => { keys[e.code] = false; });
+  addEventListener('blur', ()=>{ for (const k in keys) keys[k] = false; });
+
+  window._getMove = ()=>{
+    moveDir.f = (keys['KeyW']?1:0) - (keys['KeyS']?1:0);
+    moveDir.r = (keys['KeyD']?1:0) - (keys['KeyA']?1:0);
+  };
+}
+
+function enterDragMode(){
+  if (view.mode === 'drag' && document.getElementById('start').style.display === 'none') return;
+  view.mode = 'drag';
+  syncViewFromCamera();
+  document.getElementById('start').style.display = 'none';
+  document.getElementById('hudsub').textContent = '拖拽鼠标转视角 · WASD 移动 · 点击物件交互';
+}
+
+function setupPointer(){
+  // 拖拽转视角（未锁定时）
+  canvas.addEventListener('pointerdown', e => {
+    if (view.mode === 'lock') return;
+    view.dragging = true;
+    view.dragDist = 0;
+    view.lastX = e.clientX; view.lastY = e.clientY;
+    canvas.setPointerCapture && canvas.setPointerCapture(e.pointerId);
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (!view.dragging || view.mode === 'lock') return;
+    const dx = e.clientX - view.lastX, dy = e.clientY - view.lastY;
+    view.lastX = e.clientX; view.lastY = e.clientY;
+    view.dragDist += Math.abs(dx) + Math.abs(dy);
+    rotateView(dx, dy);
+  });
+  const endDrag = e => {
+    if (!view.dragging) return;
+    view.dragging = false;
+    canvas.releasePointerCapture && e.pointerId !== undefined &&
+      canvas.hasPointerCapture && canvas.hasPointerCapture(e.pointerId) &&
+      canvas.releasePointerCapture(e.pointerId);
+  };
+  canvas.addEventListener('pointerup', endDrag);
+  canvas.addEventListener('pointercancel', endDrag);
+  canvas.addEventListener('pointerleave', endDrag);
+
+  // 点选：锁定态用屏幕中心准星，拖拽态用鼠标位置；拖拽超过阈值不算点击
+  canvas.addEventListener('click', e => {
+    if (view.mode !== 'lock' && view.dragDist > 6) { view.dragDist = 0; return; }
+    view.dragDist = 0;
+    if (view.mode === 'lock') { pointer.set(0, 0); }
+    else {
+      pointer.x = (e.clientX/innerWidth)*2 - 1;
+      pointer.y = -(e.clientY/innerHeight)*2 + 1;
+    }
+    raycaster.setFromCamera(pointer, camera);
+    const targets = runtime ? runtime.interactables : [];
+    // 只认可见几何：旧卧室门的隐藏副本仍在场景里（枢轴保留以维持状态机），
+    // three 的射线并不判 visible，不过滤就会点中看不见的旧门，按 E 也看不到反应。
+    const hits = raycaster.intersectObjects(targets, true).filter(h => {
+      let o = h.object;
+      while (o) { if (o.visible === false) return false; o = o.parent; }
+      return true;
+    });
+    window.__lastHits = hits.map(h => h.object.name);   // 调试：记录这次点击命中
+    window.__lastPointer = [pointer.x, pointer.y, view.mode];
+    if (hits.length) selectNode(hits[0].object);
+    else deselect();
+  });
+
+  document.getElementById('act-toggle').onclick = ()=> { selectedSlot = 0; triggerSelected(); };
+  document.getElementById('act-toggle2').onclick = ()=> { selectedSlot = 1; triggerSelected(); selectedSlot = 0; };
+  document.getElementById('act-reset').onclick = ()=> resetSelected();
+  document.getElementById('act-alllight').onclick = ()=> toggleAllLights();
+  document.getElementById('act-alldoor').onclick = ()=> toggleAllDoors();
+}
+
+function selectNode(obj){
+  deselect();
+  selected = obj;
+  selectedNode = sanitizeNodeName(obj.name);
+  selectedSlot = 0;
+  let actions = runtime.index.get(selectedNode) || [];
+  // 拾取到的可能是高模驱动节点或子 mesh：先回溯 index，再查驱动节点反查表
+  if (!actions.length) {
+    const k = runtime.resolveActionKey(obj);
+    if (k) { selectedNode = k; actions = runtime.index.get(k) || []; }
+  }
+  const parts = actions.map(a => a.part).filter((v,i,arr)=>arr.indexOf(v)===i).join('、');
+  const locked = runtime.isLocked(selectedNode);
+  const shownName = String(obj.name || '').replace(/^PICK_/, '');   // 拾取代理不暴露给用户
+  document.getElementById('objinfo').innerHTML =
+    '已选中：<b>'+shownName+'</b>' +
+    (locked ? '<br><span style="color:#e0a44a">入户门已锁 · 本漫游不开放出入</span>'
+            : (parts ? '<br>可交互：'+parts : ''));
+  showHint(locked ? '入户门已锁 —— 只能在室内活动'
+                  : ('已选中 '+shownName+'，按 E 或点击「交互」操作'));
+  // 高亮：只改本 mesh 独占的材质副本，避免共享材质串色
+  if (obj.isMesh && obj.material && !Array.isArray(obj.material) && obj.material.emissive) {
+    const m = obj.material.clone();
+    m.name = obj.material.name;
+    obj.userData._hlMat = obj.material;
+    obj.material = m;
+    obj.userData._origEmissive = m.emissive.clone();
+    m.emissive.setHex(0x1a3a5c);
+  }
+}
+
+function deselect(){
+  if (selected && selected.userData._hlMat) {
+    if (selected.material && selected.material.dispose) selected.material.dispose();
+    selected.material = selected.userData._hlMat;
+    delete selected.userData._hlMat;
+    delete selected.userData._origEmissive;
+  }
+  selected = null;
+  selectedNode = null;
+  selectedSlot = 0;
+  document.getElementById('objinfo').innerHTML = '未选中对象';
+}
+
+function triggerSelected(){
+  if (!selectedNode) return;
+  // 高模驱动节点没有自己的规格条目，回溯到它所服务的规格节点
+  let key = selectedNode;
+  if (!runtime.index.has(key)) {
+    for (const [k] of runtime.index) {
+      const d = runtime._driver(k, null);
+      if (d && sanitizeNodeName(d.name) === key) { key = k; break; }
+    }
+  }
+  const ok = runtime.trigger(key, selectedSlot);
+  if (ok) {
+    const acts = runtime.index.get(key) || [];
+    showHint('交互：'+(acts[selectedSlot] ? acts[selectedSlot].part : key));
+  } else {
+    showHint('条件不满足（先压把手 / 解除反锁 / 按开门键）');
+  }
+}
+
+function resetSelected(){
+  if (!selectedNode) return;
+  let key = selectedNode;
+  if (!runtime.index.has(key)) {
+    for (const [k] of runtime.index) {
+      const d = runtime._driver(k, null);
+      if (d && sanitizeNodeName(d.name) === key) { key = k; break; }
+    }
+  }
+  runtime.reset(key);
+  showHint('已重置 '+key);
+}
+
+function toggleAllLights(){
+  if (!runtime) return;
+  const btn = document.getElementById('act-alllight');
+  const on = btn.classList.toggle('on');
+  // 真实点光：按基线强度整体开关（不再用正则误伤共享材质）
+  glbScene.traverse(o => {
+    if (!o.isLight || !o.isPointLight) return;
+    if (o.userData._baseIntensity === undefined) o.userData._baseIntensity = o.intensity;
+    o.intensity = on ? o.userData._baseIntensity : 0;
+  });
+  // 自发光灯罩：按材质名精确还原
+  for (const rec of runtime.emissiveMats.values()) {
+    if (on) { rec.mat.emissive.copy(rec.color); rec.mat.emissiveIntensity = rec.intensity; }
+    else { rec.mat.emissive.setRGB(0,0,0); rec.mat.emissiveIntensity = 0; }
+  }
+}
+
+function toggleAllDoors(){
+  if (!runtime) return;
+  const btn = document.getElementById('act-alldoor');
+  const on = btn.classList.toggle('on');
+  for (const [n, acts] of runtime.index) {
+    if (!/hinge/.test(n)) continue;
+    if (!/door|leaf|fridge/i.test(n)) continue;
+    if (runtime.isLocked(n)) continue;          // 入户门锁死，不参与批量开合
+    // 门扇受 handle/lock 门控：批量开合时先满足门控，再触发
+    const s = runtime.getState(n);
+    if (acts[0].gate && acts[0].gate.includes('handle')) { s.handle = on ? 1 : 0; s.lock = 0; }
+    if (acts[0].gate && acts[0].gate.includes('release')) s.release = on ? 1 : 0;
+    runtime.trigger(n);
+    if (!on) { s.handle = 0; s.release = 0; }
+  }
+}
+
+function showHint(msg){
+  const h = document.getElementById('hint');
+  h.textContent = msg;
+  h.classList.add('show');
+  clearTimeout(h._t);
+  h._t = setTimeout(()=>h.classList.remove('show'), 2200);
+}
+
+// 出生点：卧室（两床与北墙之间的过道，实测净宽 0.44m）
+const SPAWN = { x: 0.90, z: -1.00, lookX: -0.35, lookZ: 0.25 };
+
+// 落点安全检查：出生点若压在障碍里（或贴墙太近），向外螺旋找最近的可站位置。
+// 旧版出生点在卫生间，正好卡在洗手台与墙之间 —— 又赶上新的解算「陷入不推进」，
+// 于是「进去就动不了」。这一步保证以后无论怎么改出生点都不会卡死。
+function findFreeSpot(x, z, r) {
+  if (!collision) return { x, z };
+  const free = (px, pz) => collision.hitTest(px, pz, r + 0.06).length === 0;
+  if (free(x, z)) return { x, z };
+  for (let rad = 0.1; rad <= 2.0; rad += 0.1) {
+    for (let i = 0; i < 24; i++) {
+      const a = (i / 24) * Math.PI * 2;
+      const px = x + Math.cos(a) * rad;
+      const pz = z + Math.sin(a) * rad;
+      if (free(px, pz)) return { x: px, z: pz };
+    }
+  }
+  return { x, z };
+}
+
+function fitCamera(){
+  if (!glbScene) return;
+  const spot = findFreeSpot(SPAWN.x, SPAWN.z, PLAYER_RADIUS || 0.3);
+  camera.position.set(spot.x, FLOOR_Y + EYE_HEIGHT, spot.z);
+  camera.lookAt(SPAWN.lookX, FLOOR_Y + EYE_HEIGHT - 0.10, SPAWN.lookZ);
+  syncViewFromCamera();
+}
+
+function loadModel(){
+  const loader = new GLTFLoader();
+  const pbar = document.getElementById('pbar');
+  const pload = document.getElementById('pload');
+  loader.load(
+    './apartment.glb',
+    async (gltf)=>{
+      glbScene = gltf.scene;
+      scene.add(glbScene);
+
+      // 0. glTF 点光按坎德拉给出（25–150 cd），在 r160 物理光照下配合
+      //    ACES 曝光是合理的室内亮度；此处只做轻微收敛，保留布光层次。
+      glbScene.traverse(o => {
+        if (o.isLight && o.isPointLight) {
+          o.intensity *= 0.35;
+          o.userData._baseIntensity = o.intensity;
+        }
+      });
+
+      // 1. 程序化材质替换
+      const replaced = applyProceduralMaterials(glbScene);
+      console.log('程序化材质替换:', replaced);
+
+      // 1.2 材质微调：纯白件（冰箱/台面）太"瓷器"，抬高粗糙度、压一点点亮度。
+      //     材质是共享实例，必须按 uuid 去重只改一次 —— 否则 112 个网格会把 0.94 叠乘 112 次，直接压成黑。
+      {
+        const seen = new Set();
+        glbScene.traverse(o => {
+          if (!o.isMesh) return;
+          const ms = Array.isArray(o.material) ? o.material : [o.material];
+          for (const m of ms) {
+            if (!m || m.isShaderMaterial || seen.has(m.uuid)) continue;
+            seen.add(m.uuid);
+            if (m.name === 'Ivory enamel') {
+              m.roughness = 0.45;
+              if (m.color) m.color.multiplyScalar(0.97);
+            } else if (m.name === 'Brushed stainless steel') {
+              m.roughness = 0.34;
+            }
+          }
+        });
+      }
+
+      // 1.5 对象级精细几何覆盖（主 GLB 不改，只换 geometry/material）
+      //     必须在建交互运行时与碰撞体之前完成：
+      //       · 运行时构造时会缓存自发光基线，晚换材质会让灯开关失效
+      //       · 碰撞盒按几何 AABB 构建，晚换几何会让障碍尺寸失真
+      await applyReplacements(glbScene);
+
+      // 1.8 线缆变细：模型里的电源线/数据线做成了 15~21cm 的"软管"（键盘线 0.21m！），
+      //     按真实线径压到 8mm。只压垂直于走向的两个轴，以包围盒中心为基点，不走位。
+      {
+        const TARGET = 0.008;
+        let thinned = 0;
+        glbScene.traverse(o => {
+          if (!o.isMesh || !o.geometry) return;
+          const n = o.name || '';
+          if (!/cord|cable/i.test(n) || /flex/i.test(n)) return;
+          const g = o.geometry;
+          if (!g.boundingBox) g.computeBoundingBox();
+          const bb = g.boundingBox;
+          const size = new THREE.Vector3(); bb.getSize(size);
+          const dims = [size.x, size.y, size.z];
+          const idx = [0, 1, 2].sort((a, b) => dims[a] - dims[b]);   // 小 -> 大
+          const thick = Math.max(dims[idx[0]], dims[idx[1]]);
+          if (thick <= TARGET * 1.2) return;
+          const k = TARGET / thick;
+          const center = new THREE.Vector3(); bb.getCenter(center);
+          const pos = g.attributes.position;
+          for (let i = 0; i < pos.count; i++) {
+            const v = [pos.getX(i), pos.getY(i), pos.getZ(i)];
+            v[idx[0]] = center.getComponent(idx[0]) + (v[idx[0]] - center.getComponent(idx[0])) * k;
+            v[idx[1]] = center.getComponent(idx[1]) + (v[idx[1]] - center.getComponent(idx[1])) * k;
+            pos.setXYZ(i, v[0], v[1], v[2]);
+          }
+          pos.needsUpdate = true;
+          g.computeBoundingBox(); g.computeBoundingSphere();
+          thinned++;
+        });
+        console.log('线缆变细:', thinned, '条');
+      }
+
+      // 2. 交互运行时（先建，因为它会隐藏旧重复门几何）
+      runtime = new InteractionRuntime(scene, glbScene, actionsData);
+      console.log('交互对象:', runtime.interactables.length);
+
+      // 3. 碰撞体（在隐藏重复几何之后构建，避免把已隐藏的门算进障碍）
+      collision = new CollisionWorld(glbScene);
+      console.log('碰撞体:', collision.statics.length, '静态 +', collision.dynamics.length, '门扇', collision.debug);
+
+      // 3.5 静态合批：把非交互、非程序化材质的网格按材质合并，压 draw call
+      //     必须在碰撞体之后：合批会往 glbScene 顶层加 BATCH__ 网格，早加会被当成一个大障碍
+      const proceduralNames = Object.keys(materialParams || {});
+      const NO_BATCH = new URLSearchParams(location.search).has('nobatch');
+      const batch = NO_BATCH
+        ? { batches: 0, hidden: 0, skipped: 0, groups: 0, disabled: true }
+        : batchStatics(glbScene, runtime, { minGroup: 6, skipMaterialNames: proceduralNames });
+      console.log('静态合批:', JSON.stringify(batch));
+
+      // 2.5 小件拾取代理：墙上的翘板开关只有 6cm 宽，准星很难压准。
+      //     给它们各加一个 18cm 的不可见拾取盒（material.visible=false，不渲染但仍可被射线命中），
+      //     命名为 PICK_<规格节点>，resolveActionKey 会剥掉前缀回到规格节点。
+      {
+        const SMALL = ['Switch_rocker_bedroom', 'Switch_rocker_toilet', 'Bed_lamp_plug', 'Hood_light_button'];
+        const boxMat = new THREE.MeshBasicMaterial({ visible: false });
+        for (const spec of SMALL) {
+          const acts = runtime.index.get(spec);
+          if (!acts) continue;
+          const drv = runtime._driver(spec, acts[0]);
+          if (!drv) continue;
+          drv.updateWorldMatrix(true, true);
+          const b = new THREE.Box3();
+          const tmp = new THREE.Box3();
+          drv.traverse(o => {
+            if (!o.isMesh || !o.geometry) return;
+            if (!o.geometry.boundingBox) o.geometry.computeBoundingBox();
+            tmp.copy(o.geometry.boundingBox).applyMatrix4(o.matrixWorld);
+            b.union(tmp);
+          });
+          if (b.isEmpty()) continue;
+          const c = new THREE.Vector3(); b.getCenter(c);
+          const s0 = new THREE.Vector3(); b.getSize(s0);
+          const proxy = new THREE.Mesh(new THREE.BoxGeometry(
+            Math.max(s0.x, 0.18), Math.max(s0.y, 0.18), Math.max(s0.z, 0.18)), boxMat);
+          proxy.name = 'PICK_' + spec;
+          proxy.position.copy(c);
+          proxy.userData.pickProxy = true;
+          scene.add(proxy);
+          runtime.interactables.push(proxy);
+        }
+      }
+
+      fitCamera();
+      setupPointer();
+      window.addEventListener('resize', ()=>{
+        camera.aspect = innerWidth / innerHeight;
+        camera.updateProjectionMatrix();
+        renderer.setPixelRatio(dprNow);
+        renderer.setSize(innerWidth, innerHeight);
+      });
+      window.__ready = true;
+
+      // 调试钩子：外部摆位 / 视角 / 碰撞 / 交互回归
+      window.__setCam = (x,y,z, lx,ly,lz)=>{
+        camera.position.set(x,y,z); camera.lookAt(lx,ly,lz); syncViewFromCamera();
+      };
+      window.__viewDebug = ()=>({
+        mode: view.mode, yaw: view.yaw, pitch: view.pitch,
+        locked: !!(controls && controls.isLocked),
+        quat: camera.quaternion.toArray(),
+        pos: camera.position.toArray(),
+      });
+      window.__rotateView = (dx,dy)=> rotateView(dx,dy);
+      window.__collisionDebug = ()=>({
+        statics: collision.statics.length,
+        dynamics: collision.dynamics.length,
+        names: collision.statics.map(c=>c.name),
+        doors: collision.dynamics.map(d=>d.rect),
+        rects: collision.statics.concat(collision.dynamicRects),
+        bounds: collision.bounds,
+      });
+      window.__walk = (dx,dz)=>{
+        const prev = camera.position.clone();
+        camera.position.x += dx; camera.position.z += dz;
+        collision.refreshDynamic();
+        collision.resolve(camera.position, prev, PLAYER_RADIUS);
+        camera.position.y = FLOOR_Y + EYE_HEIGHT;
+        return { pos: camera.position.toArray(), hits: collision.hitTest(camera.position.x, camera.position.z, PLAYER_RADIUS) };
+      };
+      window.__teleport = (x,z)=>{
+        camera.position.set(x, FLOOR_Y + EYE_HEIGHT, z);
+        syncViewFromCamera();
+        return collision.hitTest(x, z, PLAYER_RADIUS);
+      };
+      window.__runtime = ()=> runtime;
+      window.__renderer = ()=> renderer;
+      window.__batchInfo = ()=> batch;
+      window.__camera = ()=> camera;
+      window.__pickTest = (nx = 0, ny = 0) => {
+        raycaster.setFromCamera(new THREE.Vector2(nx, ny), camera);
+        const hits = raycaster.intersectObjects(runtime.interactables, true);
+        return hits.slice(0, 8).map(h => ({ n: h.object.name, d: +h.distance.toFixed(2), vis: h.object.visible }));
+      };
+      window.__perf = ()=>({
+        calls: renderer.info.render.calls,
+        triangles: renderer.info.render.triangles,
+        programs: renderer.info.programs.length,
+        textures: renderer.info.memory.textures,
+        geometries: renderer.info.memory.geometries,
+        pixelRatio: renderer.getPixelRatio(),
+        buffer: [renderer.domElement.width, renderer.domElement.height],
+        css: [innerWidth, innerHeight],
+        dpr: window.devicePixelRatio,
+      });
+      window.__woodDebug = ()=>{
+        const rows = [];
+        glbScene.traverse(o => {
+          if (!o.isMesh) return;
+          const ms = Array.isArray(o.material) ? o.material : [o.material];
+          for (const m of ms) {
+            if (!m || !m.userData || !m.userData.isWood) continue;
+            rows.push({
+              name: o.name, mat: m.name,
+              scale: m.uniforms.uNodeScale.value.toArray(),
+              dir: m.uniforms.uGrainDir.value.toArray(),
+              plank: m.uniforms.uPlankEnable.value,
+            });
+          }
+        });
+        return { count: rows.length, rows: rows.slice(0, 12),
+                 plankCount: rows.filter(r=>r.plank>0.5).length };
+      };
+      window.__refineDebug = ()=>{
+        const rows = [];
+        glbScene.traverse(o => {
+          if (!o.isMesh || !o.userData._refined) return;
+          const g = o.geometry;
+          const b = g.boundingBox;
+          const m = Array.isArray(o.material) ? o.material[0] : o.material;
+          rows.push({
+            name: o.name,
+            verts: g.attributes.position.count,
+            mat: m && m.name,
+            procedural: !!(m && m.userData && m.userData.isProcedural),
+            emissive: m && m.emissive ? m.emissive.toArray() : null,
+            localBox: b ? [b.min.toArray(), b.max.toArray()] : null,
+            pos: o.position.toArray(),
+            scale: o.scale.toArray(),
+            src: o.userData._refined.source,
+          });
+        });
+        return { stats: refineStats, rows };
+      };
+
+      document.getElementById('load').classList.add('hide');
+      document.getElementById('stat').innerHTML =
+        '交互对象 '+runtime.interactables.length+' · 动作 '+actionsData.length+
+        '<br>碰撞体 '+(collision.statics.length+collision.dynamics.length)+
+        (refineStats && refineStats.applied ? '<br>精细替换 '+refineStats.applied : '');
+      animate();
+    },
+    (x)=>{
+      const p = x.loaded/x.total;
+      pbar.style.width = Math.round(p*100)+'%';
+      pload.textContent = '加载模型 ' + Math.round(p*100) + '%';
+    },
+    (err)=>{
+      document.getElementById('load').classList.add('hide');
+      document.getElementById('err').style.display='flex';
+      document.getElementById('errmsg').textContent = err.message || err;
+    }
+  );
+}
+
+function animate(){
+  requestAnimationFrame(animate);
+  const dt = Math.min(clock.getDelta(), 0.1);
+
+  // 移动：锁定态与拖拽态都可走（不再硬依赖 isLocked）
+  if (collision) {
+    window._getMove && window._getMove();
+    if (moveDir.f || moveDir.r) {
+      const speed = 2.5;
+      camera.getWorldDirection(_fwd);
+      _fwd.y = 0;
+      if (_fwd.lengthSq() < 1e-8) _fwd.set(0,0,-1);
+      _fwd.normalize();
+      _right.crossVectors(_fwd, _UP).normalize();
+
+      _prevPos.copy(camera.position);
+      camera.position.addScaledVector(_fwd, moveDir.f * speed * dt);
+      camera.position.addScaledVector(_right, moveDir.r * speed * dt);
+      collision.resolve(camera.position, _prevPos, PLAYER_RADIUS);
+    }
+    camera.position.y = FLOOR_Y + EYE_HEIGHT;
+  }
+
+  // 交互动画
+  if (runtime) runtime.update(dt);
+  // 门扇盒只在有动画时重算（静止时每帧遍历 5 扇门扇子树纯属浪费）
+  if (collision && (!runtime || runtime.isAnimating())) collision.refreshDynamic();
+
+  renderer.render(scene, camera);
+
+  const fpsEl = document.getElementById('fps');
+  const now = performance.now();
+  const dtMs = now - _frameT;
+  _frameT = now;
+  // 自适应渲染分辨率：只在明显掉帧时降，且下限 0.8，别把画面糊掉
+  if (ADAPTIVE) {
+    _perfAcc += dtMs; _perfN++;
+    if (_perfN >= 60) {
+      const avg = _perfAcc / _perfN;
+      _perfAcc = 0; _perfN = 0;
+      if (avg > 34 && dprNow > 0.8) {
+        dprNow = Math.max(0.8, dprNow - 0.15);
+        renderer.setPixelRatio(dprNow); renderer.setSize(innerWidth, innerHeight);
+      } else if (avg < 15 && dprNow < dprBase) {
+        dprNow = Math.min(dprBase, dprNow + 0.15);
+        renderer.setPixelRatio(dprNow); renderer.setSize(innerWidth, innerHeight);
+      }
+    }
+  }
+  if (now - (fpsEl._t||0) > 500) {
+    fpsEl.textContent = Math.round(1000 / (dtMs || 1)) + ' FPS';
+    fpsEl._t = now;
+  }
+}
+
+// 启动
+(async function(){
+  try {
+    [materialParams, actionsData] = await Promise.all([
+      loadJSON('./material_params.json'),
+      loadJSON('./interaction_actions.json'),
+    ]);
+    console.log('材质参数:', Object.keys(materialParams).length, '交互动作:', actionsData.length);
+    setupControls();
+    loadModel();
+  } catch (e) {
+    document.getElementById('err').style.display = 'flex';
+    document.getElementById('errmsg').textContent = '数据加载失败: ' + (e.message || e);
+  }
+})();
+</script>
+</body>
+</html>

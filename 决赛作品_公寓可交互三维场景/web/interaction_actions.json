@@ -1,0 +1,3924 @@
+[
+ {
+  "entity": "DOOR_BATH",
+  "category": "door",
+  "node": "DOOR_BATH_hinge",
+  "part": "门扇",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   2.08,
+   1.5,
+   -1.4675
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "handle>=0.75 且 lock==0（把手压到底才能开）",
+  "state": [
+   "open",
+   "lock",
+   "handle"
+  ],
+  "ui": "点击门扇：开 / 关"
+ },
+ {
+  "entity": "DOOR_BATH",
+  "category": "door",
+  "node": "DOOR_BATH_lever",
+  "part": "把手（外侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   2.815,
+   1.459,
+   -0.517
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_BATH",
+  "category": "door",
+  "node": "DOOR_BATH_lever.001",
+  "part": "把手（内侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   2.815,
+   1.541,
+   -0.517
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_BATH",
+  "category": "door",
+  "node": "DOOR_BATH_latch",
+  "part": "斜舌",
+  "dof": "translate",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   2.924,
+   1.5,
+   -0.517
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -11.3
+  },
+  "gate": "把手压下时回缩",
+  "state": [
+   "handle"
+  ],
+  "ui": "随把手动作"
+ },
+ {
+  "entity": "DOOR_BATH",
+  "category": "door",
+  "node": "DOOR_BATH_bolt",
+  "part": "门闩",
+  "dof": "translate",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   2.914,
+   1.5,
+   -0.611
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 15
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：上锁 / 开锁"
+ },
+ {
+  "entity": "DOOR_BATH",
+  "category": "door",
+  "node": "DOOR_BATH_thumb",
+  "part": "反锁钮（外侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   2.815,
+   1.462,
+   -0.611
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_BATH",
+  "category": "door",
+  "node": "DOOR_BATH_thumb.001",
+  "part": "反锁钮（内侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   2.815,
+   1.538,
+   -0.611
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_BED_EAST",
+  "category": "door",
+  "node": "DOOR_BED_EAST_hinge",
+  "part": "门扇",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   1.3243,
+   1.3105,
+   -1.4795
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -90
+  },
+  "gate": "handle>=0.75 且 lock==0（把手压到底才能开）",
+  "state": [
+   "open",
+   "lock",
+   "handle"
+  ],
+  "ui": "点击门扇：开 / 关"
+ },
+ {
+  "entity": "DOOR_BED_EAST",
+  "category": "door",
+  "node": "DOOR_BED_EAST_lever",
+  "part": "把手（外侧）",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   -0.0,
+   0.0
+  ],
+  "pivot": [
+   1.311,
+   0.6075,
+   -0.529
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_BED_EAST",
+  "category": "door",
+  "node": "DOOR_BED_EAST_lever.001",
+  "part": "把手（内侧）",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   -0.0,
+   0.0
+  ],
+  "pivot": [
+   1.397,
+   0.6075,
+   -0.529
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_BED_EAST",
+  "category": "door",
+  "node": "DOOR_BED_EAST_latch",
+  "part": "斜舌",
+  "dof": "translate",
+  "axis": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "pivot": [
+   1.354,
+   0.4985,
+   -0.529
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -11.3
+  },
+  "gate": "把手压下时回缩",
+  "state": [
+   "handle"
+  ],
+  "ui": "随把手动作"
+ },
+ {
+  "entity": "DOOR_BED_EAST",
+  "category": "door",
+  "node": "DOOR_BED_EAST_bolt",
+  "part": "门闩",
+  "dof": "translate",
+  "axis": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "pivot": [
+   1.354,
+   0.5085,
+   -0.623
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 15
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：上锁 / 开锁"
+ },
+ {
+  "entity": "DOOR_BED_EAST",
+  "category": "door",
+  "node": "DOOR_BED_EAST_thumb",
+  "part": "反锁钮（外侧）",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   -0.0,
+   0.0
+  ],
+  "pivot": [
+   1.314,
+   0.6075,
+   -0.623
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_BED_EAST",
+  "category": "door",
+  "node": "DOOR_BED_EAST_thumb.001",
+  "part": "反锁钮（内侧）",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   -0.0,
+   0.0
+  ],
+  "pivot": [
+   1.394,
+   0.6075,
+   -0.623
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_BED_NORTH",
+  "category": "door",
+  "node": "DOOR_BED_NORTH_hinge",
+  "part": "门扇",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   -0.2647,
+   1.5413,
+   -1.4745
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "handle>=0.75 且 lock==0（把手压到底才能开）",
+  "state": [
+   "open",
+   "lock",
+   "handle"
+  ],
+  "ui": "点击门扇：开 / 关"
+ },
+ {
+  "entity": "DOOR_BED_NORTH",
+  "category": "door",
+  "node": "DOOR_BED_NORTH_lever",
+  "part": "把手（外侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   0.3788,
+   1.476,
+   -0.524
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_BED_NORTH",
+  "category": "door",
+  "node": "DOOR_BED_NORTH_lever.001",
+  "part": "把手（内侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   0.3788,
+   1.558,
+   -0.524
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_BED_NORTH",
+  "category": "door",
+  "node": "DOOR_BED_NORTH_latch",
+  "part": "斜舌",
+  "dof": "translate",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   0.4878,
+   1.517,
+   -0.524
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -11.3
+  },
+  "gate": "把手压下时回缩",
+  "state": [
+   "handle"
+  ],
+  "ui": "随把手动作"
+ },
+ {
+  "entity": "DOOR_BED_NORTH",
+  "category": "door",
+  "node": "DOOR_BED_NORTH_bolt",
+  "part": "门闩",
+  "dof": "translate",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   0.4778,
+   1.517,
+   -0.618
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 15
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：上锁 / 开锁"
+ },
+ {
+  "entity": "DOOR_BED_NORTH",
+  "category": "door",
+  "node": "DOOR_BED_NORTH_thumb",
+  "part": "反锁钮（外侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   0.3788,
+   1.479,
+   -0.618
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_BED_NORTH",
+  "category": "door",
+  "node": "DOOR_BED_NORTH_thumb.001",
+  "part": "反锁钮（内侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   0.3788,
+   1.555,
+   -0.618
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_ENTRY",
+  "category": "door",
+  "node": "DOOR_ENTRY_hinge",
+  "part": "门扇",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   6.66,
+   1.67,
+   -1.4675
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "handle>=0.75 且 lock==0（把手压到底才能开）",
+  "state": [
+   "open",
+   "lock",
+   "handle"
+  ],
+  "ui": "点击门扇：开 / 关"
+ },
+ {
+  "entity": "DOOR_ENTRY",
+  "category": "door",
+  "node": "DOOR_ENTRY_lever",
+  "part": "把手（外侧）",
+  "dof": "revolute",
+  "axis": [
+   -1.0,
+   -0.0,
+   0.0
+  ],
+  "pivot": [
+   6.701,
+   2.505,
+   -0.517
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_ENTRY",
+  "category": "door",
+  "node": "DOOR_ENTRY_lever.001",
+  "part": "把手（内侧）",
+  "dof": "revolute",
+  "axis": [
+   -1.0,
+   -0.0,
+   0.0
+  ],
+  "pivot": [
+   6.619,
+   2.505,
+   -0.517
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_ENTRY",
+  "category": "door",
+  "node": "DOOR_ENTRY_latch",
+  "part": "斜舌",
+  "dof": "translate",
+  "axis": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   6.66,
+   2.614,
+   -0.517
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -11.3
+  },
+  "gate": "把手压下时回缩",
+  "state": [
+   "handle"
+  ],
+  "ui": "随把手动作"
+ },
+ {
+  "entity": "DOOR_ENTRY",
+  "category": "door",
+  "node": "DOOR_ENTRY_bolt",
+  "part": "门闩",
+  "dof": "translate",
+  "axis": [
+   -0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   6.66,
+   2.604,
+   -0.611
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 15
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：上锁 / 开锁"
+ },
+ {
+  "entity": "DOOR_ENTRY",
+  "category": "door",
+  "node": "DOOR_ENTRY_thumb",
+  "part": "反锁钮（外侧）",
+  "dof": "revolute",
+  "axis": [
+   -1.0,
+   -0.0,
+   0.0
+  ],
+  "pivot": [
+   6.698,
+   2.505,
+   -0.611
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_ENTRY",
+  "category": "door",
+  "node": "DOOR_ENTRY_thumb.001",
+  "part": "反锁钮（内侧）",
+  "dof": "revolute",
+  "axis": [
+   -1.0,
+   -0.0,
+   0.0
+  ],
+  "pivot": [
+   6.622,
+   2.505,
+   -0.611
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_OFFICE",
+  "category": "door",
+  "node": "DOOR_OFFICE_hinge",
+  "part": "门扇",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   4.7,
+   1.5,
+   -1.4675
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -90
+  },
+  "gate": "handle>=0.75 且 lock==0（把手压到底才能开）",
+  "state": [
+   "open",
+   "lock",
+   "handle"
+  ],
+  "ui": "点击门扇：开 / 关"
+ },
+ {
+  "entity": "DOOR_OFFICE",
+  "category": "door",
+  "node": "DOOR_OFFICE_lever",
+  "part": "把手（外侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   5.485,
+   1.459,
+   -0.517
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_OFFICE",
+  "category": "door",
+  "node": "DOOR_OFFICE_lever.001",
+  "part": "把手（内侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   5.485,
+   1.541,
+   -0.517
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -32
+  },
+  "gate": "无",
+  "state": [
+   "handle"
+  ],
+  "ui": "点击把手：压下"
+ },
+ {
+  "entity": "DOOR_OFFICE",
+  "category": "door",
+  "node": "DOOR_OFFICE_latch",
+  "part": "斜舌",
+  "dof": "translate",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   5.594,
+   1.5,
+   -0.517
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -11.3
+  },
+  "gate": "把手压下时回缩",
+  "state": [
+   "handle"
+  ],
+  "ui": "随把手动作"
+ },
+ {
+  "entity": "DOOR_OFFICE",
+  "category": "door",
+  "node": "DOOR_OFFICE_bolt",
+  "part": "门闩",
+  "dof": "translate",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   5.584,
+   1.5,
+   -0.611
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 15
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：上锁 / 开锁"
+ },
+ {
+  "entity": "DOOR_OFFICE",
+  "category": "door",
+  "node": "DOOR_OFFICE_thumb",
+  "part": "反锁钮（外侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   5.485,
+   1.462,
+   -0.611
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "DOOR_OFFICE",
+  "category": "door",
+  "node": "DOOR_OFFICE_thumb.001",
+  "part": "反锁钮（内侧）",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   5.485,
+   1.538,
+   -0.611
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 90
+  },
+  "gate": "无",
+  "state": [
+   "lock"
+  ],
+  "ui": "点击锁钮：转 90°"
+ },
+ {
+  "entity": "CAB_BATH",
+  "category": "cabinet",
+  "node": "CAB_BATH_leaf_1",
+  "part": "柜门 1",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   3.192,
+   1.394,
+   -1.3025
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "door_1"
+  ],
+  "ui": "点击柜门 1：开 / 关"
+ },
+ {
+  "entity": "CAB_BATH",
+  "category": "cabinet",
+  "node": "CAB_BATH_leaf_2",
+  "part": "柜门 2",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   3.192,
+   0.426,
+   -1.3025
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 105
+  },
+  "gate": "无",
+  "state": [
+   "door_2"
+  ],
+  "ui": "点击柜门 2：开 / 关"
+ },
+ {
+  "entity": "CAB_HALL",
+  "category": "cabinet",
+  "node": "CAB_HALL_leaf_1",
+  "part": "柜门 1",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   4.314,
+   1.898,
+   -1.3625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "door_1"
+  ],
+  "ui": "点击柜门 1：开 / 关"
+ },
+ {
+  "entity": "CAB_HALL",
+  "category": "cabinet",
+  "node": "CAB_HALL_leaf_2",
+  "part": "柜门 2",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   3.326,
+   1.898,
+   -1.3625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 105
+  },
+  "gate": "无",
+  "state": [
+   "door_2"
+  ],
+  "ui": "点击柜门 2：开 / 关"
+ },
+ {
+  "entity": "CAB_K_COOK",
+  "category": "cabinet",
+  "node": "CAB_K_COOK_leaf_1",
+  "part": "柜门 1",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   2.761,
+   5.897,
+   -1.3625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "door_1"
+  ],
+  "ui": "点击柜门 1：开 / 关"
+ },
+ {
+  "entity": "CAB_K_COOK",
+  "category": "cabinet",
+  "node": "CAB_K_COOK_leaf_2",
+  "part": "柜门 2",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   3.799,
+   5.897,
+   -1.3625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 105
+  },
+  "gate": "无",
+  "state": [
+   "door_2"
+  ],
+  "ui": "点击柜门 2：开 / 关"
+ },
+ {
+  "entity": "CAB_K_MICRO",
+  "category": "cabinet",
+  "node": "CAB_K_MICRO_leaf_1",
+  "part": "柜门 1",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   5.621,
+   5.897,
+   -1.3625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "door_1"
+  ],
+  "ui": "点击柜门 1：开 / 关"
+ },
+ {
+  "entity": "CAB_K_MICRO",
+  "category": "cabinet",
+  "node": "CAB_K_MICRO_leaf_2",
+  "part": "柜门 2",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   6.439,
+   5.897,
+   -1.3625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 105
+  },
+  "gate": "无",
+  "state": [
+   "door_2"
+  ],
+  "ui": "点击柜门 2：开 / 关"
+ },
+ {
+  "entity": "CAB_K_SINK",
+  "category": "cabinet",
+  "node": "CAB_K_SINK_leaf_1",
+  "part": "柜门 1",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   3.841,
+   5.897,
+   -1.3625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "door_1"
+  ],
+  "ui": "点击柜门 1：开 / 关"
+ },
+ {
+  "entity": "CAB_K_SINK",
+  "category": "cabinet",
+  "node": "CAB_K_SINK_leaf_2",
+  "part": "柜门 2",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   4.879,
+   5.897,
+   -1.3625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 105
+  },
+  "gate": "无",
+  "state": [
+   "door_2"
+  ],
+  "ui": "点击柜门 2：开 / 关"
+ },
+ {
+  "entity": "CAB_UPPER_01",
+  "category": "cabinet",
+  "node": "CAB_UPPER_01_leaf_1",
+  "part": "柜门 1",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   3.856,
+   6.272,
+   0.1375
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "door_1"
+  ],
+  "ui": "点击柜门 1：开 / 关"
+ },
+ {
+  "entity": "CAB_UPPER_01",
+  "category": "cabinet",
+  "node": "CAB_UPPER_01_leaf_2",
+  "part": "柜门 2",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   4.864,
+   6.272,
+   0.1375
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 105
+  },
+  "gate": "无",
+  "state": [
+   "door_2"
+  ],
+  "ui": "点击柜门 2：开 / 关"
+ },
+ {
+  "entity": "CAB_UPPER_02",
+  "category": "cabinet",
+  "node": "CAB_UPPER_02_leaf_1",
+  "part": "柜门 1",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   5.621,
+   6.272,
+   0.1375
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "door_1"
+  ],
+  "ui": "点击柜门 1：开 / 关"
+ },
+ {
+  "entity": "CAB_UPPER_02",
+  "category": "cabinet",
+  "node": "CAB_UPPER_02_leaf_2",
+  "part": "柜门 2",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   6.439,
+   6.272,
+   0.1375
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 105
+  },
+  "gate": "无",
+  "state": [
+   "door_2"
+  ],
+  "ui": "点击柜门 2：开 / 关"
+ },
+ {
+  "entity": "CAB_K_DRAWERS",
+  "category": "drawer",
+  "node": "CAB_K_DRAWERS_drawer_01",
+  "part": "抽屉 1",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   5.25,
+   6.23,
+   -1.3525
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -420
+  },
+  "gate": "无",
+  "state": [
+   "drawer_1"
+  ],
+  "ui": "点击 / 拖拽抽屉 1：拉出 420 mm"
+ },
+ {
+  "entity": "CAB_K_DRAWERS",
+  "category": "drawer",
+  "node": "CAB_K_DRAWERS_drawer_02",
+  "part": "抽屉 2",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   5.25,
+   6.23,
+   -1.1058
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -420
+  },
+  "gate": "无",
+  "state": [
+   "drawer_2"
+  ],
+  "ui": "点击 / 拖拽抽屉 2：拉出 420 mm"
+ },
+ {
+  "entity": "CAB_K_DRAWERS",
+  "category": "drawer",
+  "node": "CAB_K_DRAWERS_drawer_03",
+  "part": "抽屉 3",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   5.25,
+   6.23,
+   -0.8592
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -420
+  },
+  "gate": "无",
+  "state": [
+   "drawer_3"
+  ],
+  "ui": "点击 / 拖拽抽屉 3：拉出 420 mm"
+ },
+ {
+  "entity": "FRIDGE_01",
+  "category": "appliance",
+  "node": "Fridge_freezer_hinge",
+  "part": "冷冻室门",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   1.978,
+   5.78,
+   -1.4025
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "freezer"
+  ],
+  "ui": "点击上门：开 / 关"
+ },
+ {
+  "entity": "FRIDGE_01",
+  "category": "appliance",
+  "node": "Fridge_refrigerator_hinge",
+  "part": "冷藏室门",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   1.978,
+   5.78,
+   -0.7825
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "无",
+  "state": [
+   "refrigerator"
+  ],
+  "ui": "点击下门：开 / 关"
+ },
+ {
+  "entity": "MICRO_01",
+  "category": "appliance",
+  "node": "Microwave_door_hinge",
+  "part": "炉门",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   5.743,
+   5.967,
+   -0.5145
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -105
+  },
+  "gate": "release>0.5（先按开门键）",
+  "state": [
+   "open",
+   "release"
+  ],
+  "ui": "点击炉门：开 / 关"
+ },
+ {
+  "entity": "MICRO_01",
+  "category": "appliance",
+  "node": "MW_button_release",
+  "part": "开门键",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   6.265,
+   5.968,
+   -0.4605
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -5
+  },
+  "gate": "无",
+  "state": [
+   "release"
+  ],
+  "ui": "点击按钮：按下 5 mm"
+ },
+ {
+  "entity": "MICRO_01",
+  "category": "appliance",
+  "node": "MW_button_start",
+  "part": "启动键",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   6.265,
+   5.968,
+   -0.3855
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -5
+  },
+  "gate": "无",
+  "state": [
+   "start"
+  ],
+  "ui": "点击按钮：按下 5 mm"
+ },
+ {
+  "entity": "MICRO_01",
+  "category": "appliance",
+  "node": "MW_button_stop",
+  "part": "停止键",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   6.265,
+   5.968,
+   -0.3305
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -5
+  },
+  "gate": "无",
+  "state": [
+   "stop"
+  ],
+  "ui": "点击按钮：按下 5 mm"
+ },
+ {
+  "entity": "MICRO_01",
+  "category": "appliance",
+  "node": "MW_power_knob",
+  "part": "功率旋钮",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   6.264,
+   5.962,
+   -0.2505
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 270
+  },
+  "gate": "无",
+  "state": [
+   "power"
+  ],
+  "ui": "拖拽旋钮：0 → 270° 连续调"
+ },
+ {
+  "entity": "MICRO_01",
+  "category": "appliance",
+  "node": "MW_turntable",
+  "part": "转盘",
+  "dof": "spin",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   5.959,
+   6.19,
+   -0.4835
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 110
+  },
+  "gate": "running=1 且 open=0",
+  "state": [
+   "running",
+   "open"
+  ],
+  "ui": "随启动自动转（110°/s）"
+ },
+ {
+  "entity": "HOOD_01",
+  "category": "appliance",
+  "node": "Hood fan rotor",
+  "part": "风机叶轮",
+  "dof": "spin",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   3.28,
+   6.42,
+   0.3175
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 825
+  },
+  "gate": "fan=1",
+  "state": [
+   "fan"
+  ],
+  "ui": "点击风扇键：启动 / 停止（825°/s ≈ 138 rpm）"
+ },
+ {
+  "entity": "HOOD_01",
+  "category": "appliance",
+  "node": "Hood fan button",
+  "part": "风扇键",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   3.2,
+   6.075,
+   0.1975
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 3
+  },
+  "gate": "无",
+  "state": [
+   "fan"
+  ],
+  "ui": "点击按键：按下 3 mm"
+ },
+ {
+  "entity": "HOOD_01",
+  "category": "appliance",
+  "node": "Hood light button",
+  "part": "照明键",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   3.36,
+   6.075,
+   0.1975
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 3
+  },
+  "gate": "无",
+  "state": [
+   "light"
+  ],
+  "ui": "点击按键：按下 3 mm"
+ },
+ {
+  "entity": "AC_BED",
+  "category": "appliance",
+  "node": "AC_louver",
+  "part": "导风板",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   0.12,
+   1.3,
+   1.0175
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -43
+  },
+  "gate": "无",
+  "state": [
+   "louver"
+  ],
+  "ui": "点击导风板：扫风 / 停（当前 louver=0.4 → -17.2°）"
+ },
+ {
+  "entity": "COMPUTER_01",
+  "category": "device",
+  "node": "Monitor_height",
+  "part": "显示器升降",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   5.18,
+   -1.23,
+   -0.3525
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 120
+  },
+  "gate": "无",
+  "state": [
+   "height"
+  ],
+  "ui": "拖拽显示器：升降 0–120 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_000_Esc",
+  "part": "键帽 KEY_000_Esc",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_001_F1",
+  "part": "键帽 KEY_001_F1",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_002_F2",
+  "part": "键帽 KEY_002_F2",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_003_F3",
+  "part": "键帽 KEY_003_F3",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_004_F4",
+  "part": "键帽 KEY_004_F4",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_005_F5",
+  "part": "键帽 KEY_005_F5",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_006_F6",
+  "part": "键帽 KEY_006_F6",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_007_F7",
+  "part": "键帽 KEY_007_F7",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_008_F8",
+  "part": "键帽 KEY_008_F8",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_009_F9",
+  "part": "键帽 KEY_009_F9",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_010_F10",
+  "part": "键帽 KEY_010_F10",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_011_F11",
+  "part": "键帽 KEY_011_F11",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_012_F12",
+  "part": "键帽 KEY_012_F12",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_013_Prt",
+  "part": "键帽 KEY_013_Prt",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_014_Del",
+  "part": "键帽 KEY_014_Del",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_015_Home",
+  "part": "键帽 KEY_015_Home",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_016_~",
+  "part": "键帽 KEY_016_~",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_017_1",
+  "part": "键帽 KEY_017_1",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_018_2",
+  "part": "键帽 KEY_018_2",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_019_3",
+  "part": "键帽 KEY_019_3",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_020_4",
+  "part": "键帽 KEY_020_4",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_021_5",
+  "part": "键帽 KEY_021_5",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_022_6",
+  "part": "键帽 KEY_022_6",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_023_7",
+  "part": "键帽 KEY_023_7",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_024_8",
+  "part": "键帽 KEY_024_8",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_025_9",
+  "part": "键帽 KEY_025_9",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_026_0",
+  "part": "键帽 KEY_026_0",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_027_-",
+  "part": "键帽 KEY_027_-",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_028_=",
+  "part": "键帽 KEY_028_=",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_029_Bksp",
+  "part": "键帽 KEY_029_Bksp",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_030_Ins",
+  "part": "键帽 KEY_030_Ins",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_031_PgUp",
+  "part": "键帽 KEY_031_PgUp",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_032_Tab",
+  "part": "键帽 KEY_032_Tab",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_033_Q",
+  "part": "键帽 KEY_033_Q",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_034_W",
+  "part": "键帽 KEY_034_W",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_035_E",
+  "part": "键帽 KEY_035_E",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_036_R",
+  "part": "键帽 KEY_036_R",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_037_T",
+  "part": "键帽 KEY_037_T",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_038_Y",
+  "part": "键帽 KEY_038_Y",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_039_U",
+  "part": "键帽 KEY_039_U",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_040_I",
+  "part": "键帽 KEY_040_I",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_041_O",
+  "part": "键帽 KEY_041_O",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_042_P",
+  "part": "键帽 KEY_042_P",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_043_[",
+  "part": "键帽 KEY_043_[",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_044_]",
+  "part": "键帽 KEY_044_]",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_045_slash",
+  "part": "键帽 KEY_045_slash",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_046_PgDn",
+  "part": "键帽 KEY_046_PgDn",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_047_Caps",
+  "part": "键帽 KEY_047_Caps",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_048_A",
+  "part": "键帽 KEY_048_A",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_049_S",
+  "part": "键帽 KEY_049_S",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_050_D",
+  "part": "键帽 KEY_050_D",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_051_F",
+  "part": "键帽 KEY_051_F",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_052_G",
+  "part": "键帽 KEY_052_G",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_053_H",
+  "part": "键帽 KEY_053_H",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_054_J",
+  "part": "键帽 KEY_054_J",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_055_K",
+  "part": "键帽 KEY_055_K",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_056_L",
+  "part": "键帽 KEY_056_L",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_057_;",
+  "part": "键帽 KEY_057_;",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_058_'",
+  "part": "键帽 KEY_058_'",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_059_Enter",
+  "part": "键帽 KEY_059_Enter",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_060_End",
+  "part": "键帽 KEY_060_End",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_061_Shift",
+  "part": "键帽 KEY_061_Shift",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_062_Z",
+  "part": "键帽 KEY_062_Z",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_063_X",
+  "part": "键帽 KEY_063_X",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_064_C",
+  "part": "键帽 KEY_064_C",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_065_V",
+  "part": "键帽 KEY_065_V",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_066_B",
+  "part": "键帽 KEY_066_B",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_067_N",
+  "part": "键帽 KEY_067_N",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_068_M",
+  "part": "键帽 KEY_068_M",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_069_,",
+  "part": "键帽 KEY_069_,",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_070_.",
+  "part": "键帽 KEY_070_.",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_071_/",
+  "part": "键帽 KEY_071_/",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_072_Shift",
+  "part": "键帽 KEY_072_Shift",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_073_Up",
+  "part": "键帽 KEY_073_Up",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_074_End",
+  "part": "键帽 KEY_074_End",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_075_Ctrl",
+  "part": "键帽 KEY_075_Ctrl",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_076_Win",
+  "part": "键帽 KEY_076_Win",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_077_Alt",
+  "part": "键帽 KEY_077_Alt",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_078_Space",
+  "part": "键帽 KEY_078_Space",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_079_Alt",
+  "part": "键帽 KEY_079_Alt",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_080_Fn",
+  "part": "键帽 KEY_080_Fn",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_081_Left",
+  "part": "键帽 KEY_081_Left",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_082_Down",
+  "part": "键帽 KEY_082_Down",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "KEYBOARD_01",
+  "category": "device",
+  "node": "KEY_083_Right",
+  "part": "键帽 KEY_083_Right",
+  "dof": "press",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2.8
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "逐键点击：下沉 2.8 mm"
+ },
+ {
+  "entity": "MOUSE_01",
+  "category": "device",
+  "node": "Mouse_button_-1",
+  "part": "左键",
+  "dof": "press",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   5.614,
+   -0.846,
+   -0.666
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 1
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "点击：下沉 1 mm"
+ },
+ {
+  "entity": "MOUSE_01",
+  "category": "device",
+  "node": "Mouse_button_1",
+  "part": "右键",
+  "dof": "press",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   5.646,
+   -0.846,
+   -0.666
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 1
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "点击：下沉 1 mm"
+ },
+ {
+  "entity": "SHOWER_01",
+  "category": "fixture",
+  "node": "Shower_door_hinge",
+  "part": "淋浴门",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   2.55,
+   -0.31,
+   -1.3505
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -90
+  },
+  "gate": "无",
+  "state": [
+   "open"
+  ],
+  "ui": "点击玻璃门：开 / 关"
+ },
+ {
+  "entity": "SHOWER_01",
+  "category": "fixture",
+  "node": "Shower_mixer",
+  "part": "混水阀",
+  "dof": "revolute",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   3.35,
+   -1.35,
+   -0.4355
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 69
+  },
+  "gate": "无",
+  "state": [
+   "flow"
+  ],
+  "ui": "拖拽阀柄：0 → 69°"
+ },
+ {
+  "entity": "WC_01",
+  "category": "fixture",
+  "node": "WC_lid_hinge",
+  "part": "马桶盖",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   2.02,
+   -1.3,
+   -0.9925
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 100
+  },
+  "gate": "无",
+  "state": [
+   "lid"
+  ],
+  "ui": "点击盖板：掀开 / 合上"
+ },
+ {
+  "entity": "WC_01",
+  "category": "fixture",
+  "node": "WC_seat_hinge",
+  "part": "坐圈",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   2.02,
+   -1.3,
+   -1.0175
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 100
+  },
+  "gate": "无",
+  "state": [
+   "seat"
+  ],
+  "ui": "点击坐圈：掀起 / 放下"
+ },
+ {
+  "entity": "WC_01",
+  "category": "fixture",
+  "node": "WC_flush_button",
+  "part": "冲水键",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   2.1,
+   -1.35,
+   -0.5795
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": -4
+  },
+  "gate": "无",
+  "state": [
+   "press"
+  ],
+  "ui": "点击按钮：按下 4 mm"
+ },
+ {
+  "entity": "SINK_K_01",
+  "category": "fixture",
+  "node": "Sink_mixer_lever",
+  "part": "龙头把手",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   4.403,
+   6.46,
+   -0.4625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -34
+  },
+  "gate": "无",
+  "state": [
+   "flow"
+  ],
+  "ui": "拖拽把手：开 / 关水"
+ },
+ {
+  "entity": "SINK_K_01",
+  "category": "fixture",
+  "node": "Sink_mixer_lever",
+  "part": "把手转向（冷热）",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   4.403,
+   6.46,
+   -0.4625
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 40
+  },
+  "gate": "无",
+  "state": [
+   "temperature"
+  ],
+  "ui": "左右拖拽：调水温 -20°…+20°"
+ },
+ {
+  "entity": "SINK_K_01",
+  "category": "fixture",
+  "node": "Sink_visual_water",
+  "part": "水流可视体",
+  "dof": "scale",
+  "axis": null,
+  "pivot": null,
+  "travel": {
+   "unit": "ratio",
+   "min": 0,
+   "max": 1
+  },
+  "gate": "flow>0 才显示",
+  "state": [
+   "flow"
+  ],
+  "ui": "随开度缩放，flow<0.001 时隐藏"
+ },
+ {
+  "entity": "SINK_BATH",
+  "category": "fixture",
+  "node": "Vanity mixer lever",
+  "part": "龙头把手",
+  "dof": "revolute",
+  "axis": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "pivot": [
+   3.615,
+   0.87,
+   -0.5225
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": -34
+  },
+  "gate": "无",
+  "state": [
+   "flow"
+  ],
+  "ui": "拖拽把手：开 / 关水"
+ },
+ {
+  "entity": "SINK_BATH",
+  "category": "fixture",
+  "node": "Vanity mixer lever",
+  "part": "把手转向（冷热）",
+  "dof": "revolute",
+  "axis": [
+   -0.0,
+   -1.0,
+   0.0
+  ],
+  "pivot": [
+   3.615,
+   0.87,
+   -0.5225
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 40
+  },
+  "gate": "无",
+  "state": [
+   "temperature"
+  ],
+  "ui": "左右拖拽：调水温 -20°…+20°"
+ },
+ {
+  "entity": "SWITCH_BED",
+  "category": "control",
+  "node": "Switch_rocker_bedroom",
+  "part": "卧室主灯翘板",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   0.706,
+   1.412,
+   -0.3825
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": -4.3,
+   "max": 4.3
+  },
+  "gate": "无",
+  "state": [
+   "bedroom"
+  ],
+  "ui": "点击翘板：开 / 关卧室顶灯"
+ },
+ {
+  "entity": "SWITCH_BED",
+  "category": "control",
+  "node": "Switch_rocker_toilet",
+  "part": "卫生间灯翘板",
+  "dof": "revolute",
+  "axis": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "pivot": [
+   0.774,
+   1.412,
+   -0.3825
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": -4.3,
+   "max": 4.3
+  },
+  "gate": "无",
+  "state": [
+   "toilet"
+  ],
+  "ui": "点击翘板：开 / 关卫生间灯"
+ },
+ {
+  "entity": "SOCKET_BED",
+  "category": "control",
+  "node": "Bed_lamp_plug",
+  "part": "床头灯插头",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pivot": [
+   -0.373,
+   -1.381,
+   -1.1625
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 30
+  },
+  "gate": "无",
+  "state": [
+   "withdraw"
+  ],
+  "ui": "拖拽插头：拔出 0–30 mm"
+ },
+ {
+  "entity": "Removable bottle lid",
+  "category": "prop",
+  "node": "Removable bottle lid",
+  "part": "瓶盖",
+  "dof": "translate",
+  "axis": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "pivot": [
+   2.328,
+   5.88,
+   -0.4075
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 185
+  },
+  "gate": "无",
+  "state": [
+   "lift"
+  ],
+  "ui": "拖拽瓶盖：提起"
+ },
+ {
+  "entity": "HOB_01",
+  "category": "appliance",
+  "node": "Induction surface",
+  "part": "电磁炉面板",
+  "dof": "press",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "pivot": [
+   3.28,
+   6.17,
+   -0.53
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2
+  },
+  "gate": "无",
+  "state": [
+   "on"
+  ],
+  "ui": "点击面板：开 / 关电磁炉"
+ },
+ {
+  "entity": "FLOOR_LAMP",
+  "category": "lighting",
+  "node": "Floor lamp illumination",
+  "part": "落地灯灯罩",
+  "dof": "press",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "pivot": [
+   0,
+   0,
+   0
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2
+  },
+  "gate": "无",
+  "state": [
+   "on"
+  ],
+  "ui": "点击灯罩：开 / 关落地灯"
+ },
+ {
+  "entity": "WIN_LIVING",
+  "category": "window",
+  "node": "WIN_LIVING",
+  "part": "客厅窗扇",
+  "dof": "revolute",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "pivot": [
+   -1.41,
+   4.95,
+   -0.66
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 30
+  },
+  "gate": "无",
+  "state": [
+   "open"
+  ],
+  "ui": "点击窗扇：开 / 关"
+ },
+ {
+  "entity": "WIN_OFFICE",
+  "category": "window",
+  "node": "WIN_OFFICE",
+  "part": "办公窗扇",
+  "dof": "revolute",
+  "axis": [
+   0,
+   0,
+   1
+  ],
+  "pivot": [
+   5.03,
+   -1.5,
+   -0.66
+  ],
+  "travel": {
+   "unit": "deg",
+   "min": 0,
+   "max": 30
+  },
+  "gate": "无",
+  "state": [
+   "open"
+  ],
+  "ui": "点击窗扇：开 / 关"
+ },
+ {
+  "entity": "LIGHT_BED",
+  "category": "lighting",
+  "node": "LIGHT_BED_diffuser",
+  "part": "卧室吸顶灯灯罩",
+  "dof": "press",
+  "axis": [
+   0,
+   0,
+   -1
+  ],
+  "pivot": [
+   -0.33,
+   -0.99,
+   1.46
+  ],
+  "travel": {
+   "unit": "mm",
+   "min": 0,
+   "max": 2
+  },
+  "gate": "无",
+  "state": [
+   "on"
+  ],
+  "ui": "点击吸顶灯：开 / 关"
+ }
+]

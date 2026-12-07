@@ -1,0 +1,429 @@
+{
+ "Honey oak procedural grain": {
+  "roughness": 0.5,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   2.0,
+   85.0,
+   8.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.416,
+     0.29,
+     0.176
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.635,
+     0.482,
+     0.325
+    ]
+   ]
+  ],
+  "bump_strength": 0.3,
+  "wood": {
+   "ring_freq": 5.5,
+   "fiber_freq": 42.0,
+   "fiber_along": 1.2,
+   "var_amount": 0.22,
+   "grain_dir": [
+    1,
+    0,
+    0
+   ],
+   "plank": [
+    1.04,
+    0,
+    0.164
+   ]
+  }
+ },
+ "oak vertical grain": {
+  "roughness": 0.5,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   85.0,
+   85.0,
+   2.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.416,
+     0.29,
+     0.176
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.635,
+     0.482,
+     0.325
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142,
+  "wood": {
+   "ring_freq": 5.5,
+   "fiber_freq": 34.0,
+   "fiber_along": 1.2,
+   "var_amount": 0.1,
+   "grain_dir": [
+    0,
+    1,
+    0
+   ]
+  }
+ },
+ "pale vertical grain": {
+  "roughness": 0.52,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   85.0,
+   85.0,
+   2.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.545,
+     0.424,
+     0.294
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.757,
+     0.635,
+     0.478
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142,
+  "wood": {
+   "ring_freq": 5.5,
+   "fiber_freq": 34.0,
+   "fiber_along": 1.2,
+   "var_amount": 0.1,
+   "grain_dir": [
+    0,
+    1,
+    0
+   ]
+  }
+ },
+ "Pale oak procedural grain": {
+  "roughness": 0.52,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   2.0,
+   85.0,
+   8.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.545,
+     0.424,
+     0.294
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.757,
+     0.635,
+     0.478
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142,
+  "wood": {
+   "ring_freq": 5.5,
+   "fiber_freq": 34.0,
+   "fiber_along": 1.2,
+   "var_amount": 0.1
+  }
+ },
+ "Walnut grain": {
+  "roughness": 0.45,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   2.0,
+   85.0,
+   8.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.165,
+     0.102,
+     0.062
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.306,
+     0.2,
+     0.125
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142,
+  "wood": {
+   "ring_freq": 5.5,
+   "fiber_freq": 34.0,
+   "fiber_along": 1.2,
+   "var_amount": 0.06
+  }
+ },
+ "Honed limestone": {
+  "roughness": 0.59,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.598,
+     0.58,
+     0.506
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.689,
+     0.668,
+     0.583
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142
+ },
+ "Warm porcelain tile": {
+  "roughness": 0.34,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.442,
+     0.451,
+     0.414
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.509,
+     0.519,
+     0.477
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142
+ },
+ "Warm chalk plaster": {
+  "roughness": 0.87,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   48.0,
+   48.0,
+   48.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.758,
+     0.739,
+     0.672
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.806,
+     0.785,
+     0.714
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142
+ },
+ "Sage painted wall": {
+  "roughness": 0.8,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   48.0,
+   48.0,
+   48.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.24,
+     0.326,
+     0.269
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.255,
+     0.347,
+     0.286
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142
+ },
+ "Ivory woven linen": {
+  "roughness": 0.9,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   360.0,
+   360.0,
+   360.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.745,
+     0.727,
+     0.644
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.85,
+     0.83,
+     0.735
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142
+ },
+ "Seafoam linen": {
+  "roughness": 0.96,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   360.0,
+   360.0,
+   360.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.185,
+     0.196,
+     0.17
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.212,
+     0.224,
+     0.196
+    ]
+   ]
+  ],
+  "bump_strength": 0.4
+ },
+ "Oatmeal boucle": {
+  "roughness": 0.96,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   360.0,
+   360.0,
+   360.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.524,
+     0.469,
+     0.368
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.599,
+     0.535,
+     0.42
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142
+ },
+ "Wool rug": {
+  "roughness": 0.98,
+  "noise_scale": 1.0,
+  "noise_detail": 3.0,
+  "vect_multiply": [
+   360.0,
+   360.0,
+   360.0
+  ],
+  "ramp": [
+   [
+    0.15,
+    [
+     0.524,
+     0.469,
+     0.359
+    ]
+   ],
+   [
+    0.85,
+    [
+     0.599,
+     0.535,
+     0.41
+    ]
+   ]
+  ],
+  "bump_strength": 0.1899999976158142
+ }
+}
